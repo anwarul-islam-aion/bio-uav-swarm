@@ -1,0 +1,7 @@
+{
+ "reads": [
+  "results\\t4\\g4_summary_kinematic.json",
+  "results\\t4\\g4_summary_dense.json"
+ ],
+ "panels": "a clean UAVs, b saccades/s, c median slot error (log), d contacts/100 m; grey = forests 0-4, orange = mean with forest-bootstrap 95% CI; shaded = g 0.1-0.3, dotted line = g 0.1 (operating point)"
+}

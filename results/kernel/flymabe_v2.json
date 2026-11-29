@@ -1,0 +1,59 @@
+{
+ "file": "data\\flymabe2022\\test1_v3.npz",
+ "group": "control",
+ "group_videos": [
+  "/groups/branson/bransonlab/flybubble_social/CsChr_JHS_K_85321_RigD_20210903T075652",
+  "/groups/branson/bransonlab/flybubble_social/NorpA_JHS_K_85321_RigC_20210903T065147",
+  "/groups/branson/bransonlab/flybubble_social/nochr_TrpApBDP_Unknown_RigA_20201216T170209",
+  "/groups/branson/bransonlab/flybubble_social/nochr_TrpApBDP_Unknown_RigD_20201216T161008"
+ ],
+ "superclass_video_counts": {
+  "courtship": 6,
+  "control": 4,
+  "blind": 4,
+  "aIPg": 5,
+  "pC1": 3,
+  "aggression": 8,
+  "GMR71G01": 2,
+  "sexseparated": 3
+ },
+ "alpha": 10000.0,
+ "results": {
+  "turn_enc": {
+   "lovo_videos": 4,
+   "samples": 114828,
+   "mse_gain_kernel_vs_shifted_null": -7.2e-06,
+   "ci95": [
+    -5.95e-05,
+    2.64e-05
+   ],
+   "relative_gain": -0.00021,
+   "videos_kernel_better": 1,
+   "transfer_relative_gain": -0.00016
+  },
+  "turn_all": {
+   "lovo_videos": 4,
+   "samples": 366587,
+   "mse_gain_kernel_vs_shifted_null": -5.3e-06,
+   "ci95": [
+    -2.01e-05,
+    7.7e-06
+   ],
+   "relative_gain": -0.00019,
+   "videos_kernel_better": 2,
+   "transfer_relative_gain": -6e-05
+  },
+  "speed_enc": {
+   "lovo_videos": 4,
+   "samples": 114828,
+   "mse_gain_kernel_vs_shifted_null": -0.0717788,
+   "ci95": [
+    -0.4262348,
+    0.3300339
+   ],
+   "relative_gain": -0.00175,
+   "videos_kernel_better": 2,
+   "transfer_relative_gain": 0.00512
+  }
+ }
+}

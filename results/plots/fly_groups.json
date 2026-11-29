@@ -1,0 +1,18 @@
+{
+ "figure": "fly_groups",
+ "generated": "2026-11-26 07:24",
+ "inputs_found": [
+  "results/kernel/group_sim_r3.json",
+  "results/kernel/group_sim_v3.json",
+  "results/kernel/pair_corr_v3.json",
+  "results/kernel/speed_by_nn_v3.json"
+ ],
+ "panels": {
+  "a": "g(r) real/time-shifted null, bands as stored in pair_corr_v3.json",
+  "b": "control group, real/null ratio per 45 deg sector, pairs within 2 BL",
+  "c": "mean walking speed real - null, intervals as stored",
+  "d": "mean over held-out control videos; R3 from group_sim_r3.json when present (own R2 re-simulation)",
+  "e": "per-video spacing loss; bar = mean; R2-R1 paired CI from group_sim_v3.json"
+ },
+ "layout": "two-column plot sizes"
+}

@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+envs/
+data/
+repos/
+*.npz
+*.npy
+*.feather
+*.parquet
+results/**/run_logs*.zip
+sim3d/worlds/*/*.sdf.bak
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,149 @@
+{
+ "positive_two_hop_total": 447453.0,
+ "negative_two_hop_total": -992325.0,
+ "untyped_positive_share": null,
+ "top_types": [
+  {
+   "type": "CB4102",
+   "share_of_positive": 0.1672,
+   "two_hop": 74799.0,
+   "left": 40602.0,
+   "right": 34197.0,
+   "neurons_on_path": 7
+  },
+  {
+   "type": "PLP229",
+   "share_of_positive": 0.1499,
+   "two_hop": 67051.0,
+   "left": 34932.0,
+   "right": 32119.0,
+   "neurons_on_path": 2
+  },
+  {
+   "type": "CL340",
+   "share_of_positive": 0.0797,
+   "two_hop": 35644.0,
+   "left": 23185.0,
+   "right": 12459.0,
+   "neurons_on_path": 4
+  },
+  {
+   "type": "CB0734",
+   "share_of_positive": 0.0757,
+   "two_hop": 33860.0,
+   "left": 21386.0,
+   "right": 12474.0,
+   "neurons_on_path": 4
+  },
+  {
+   "type": "PS208",
+   "share_of_positive": 0.0712,
+   "two_hop": 31837.0,
+   "left": 18010.0,
+   "right": 13827.0,
+   "neurons_on_path": 11
+  },
+  {
+   "type": "DNp05",
+   "share_of_positive": 0.0428,
+   "two_hop": 19162.0,
+   "left": 19162.0,
+   "right": 0.0,
+   "neurons_on_path": 1
+  },
+  {
+   "type": "PLP093",
+   "share_of_positive": 0.0295,
+   "two_hop": 13195.0,
+   "left": 6860.0,
+   "right": 6335.0,
+   "neurons_on_path": 2
+  },
+  {
+   "type": "WED125",
+   "share_of_positive": 0.0268,
+   "two_hop": 11970.0,
+   "left": 7154.0,
+   "right": 4816.0,
+   "neurons_on_path": 3
+  },
+  {
+   "type": "LC23",
+   "share_of_positive": 0.0244,
+   "two_hop": 10930.0,
+   "left": 4216.0,
+   "right": 6714.0,
+   "neurons_on_path": 11
+  },
+  {
+   "type": "DNp04",
+   "share_of_positive": 0.0214,
+   "two_hop": 9580.0,
+   "left": 0.0,
+   "right": 9580.0,
+   "neurons_on_path": 1
+  },
+  {
+   "type": "PS182",
+   "share_of_positive": 0.0197,
+   "two_hop": 8820.0,
+   "left": 3640.0,
+   "right": 5180.0,
+   "neurons_on_path": 2
+  },
+  {
+   "type": "PLP092",
+   "share_of_positive": 0.0191,
+   "two_hop": 8568.0,
+   "left": 6048.0,
+   "right": 2520.0,
+   "neurons_on_path": 2
+  },
+  {
+   "type": "PLP150",
+   "share_of_positive": 0.0183,
+   "two_hop": 8175.0,
+   "left": 5196.0,
+   "right": 2979.0,
+   "neurons_on_path": 8
+  },
+  {
+   "type": "PVLP128",
+   "share_of_positive": 0.0169,
+   "two_hop": 7572.0,
+   "left": 2572.0,
+   "right": 5000.0,
+   "neurons_on_path": 4
+  },
+  {
+   "type": "CB1649",
+   "share_of_positive": 0.0164,
+   "two_hop": 7330.0,
+   "left": 4930.0,
+   "right": 2400.0,
+   "neurons_on_path": 2
+  }
+ ],
+ "most_negative_types": [
+  {
+   "type": "PS002",
+   "two_hop": -37539.0
+  },
+  {
+   "type": "GNG385",
+   "two_hop": -52121.0
+  },
+  {
+   "type": "PVLP024",
+   "two_hop": -94694.0
+  },
+  {
+   "type": "PLP034",
+   "two_hop": -133993.0
+  },
+  {
+   "type": "PLP060",
+   "two_hop": -301342.0
+  }
+ ]
+}

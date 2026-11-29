@@ -1,0 +1,47 @@
+[
+ {
+  "controller": "reflex",
+  "agents": 16,
+  "T_s": 30.0,
+  "posts": 100,
+  "gust_sd": 0.3,
+  "seed": 1,
+  "scale": 1.0,
+  "sfa_b": 0.0,
+  "loom_gain": 1.0,
+  "reflex_thr": 0.3,
+  "side_gain": {
+   "L": 1.0,
+   "R": 1.0
+  },
+  "collisions_per_agent": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "collisions_per_100m": 0.0,
+  "agents_without_collision": 16,
+  "saccades_per_s": 0.11,
+  "saccade_left_fraction": 0.585,
+  "saccade_one_sidedness_mean": 0.713,
+  "mean_abs_yaw_rate": 0.344,
+  "mean_abs_cmd": 0.141,
+  "median_min_clearance_m": 0.918,
+  "cells_visited_per_agent": 20.3,
+  "wall_s": 2.0,
+  "realtime_factor": 15.1155
+ }
+]

@@ -1,0 +1,339 @@
+{
+ "suite": "lesion",
+ "args": {
+  "suite": "lesion",
+  "agents": 8,
+  "blocks": 4,
+  "T": 30.0,
+  "posts": 100,
+  "gust": 0.3,
+  "seed": 0,
+  "loom_gain": 1.0,
+  "side_gain": "0.7925,1",
+  "reflex_thr": 0.3,
+  "ctrls": "brain_sacc,straight",
+  "only": "exc6,PLP060,PLP034,inh3",
+  "tag": "t1_c3"
+ },
+ "rows": [
+  {
+   "condition": "exc6",
+   "spec": {
+    "silence": [
+     "CB4102",
+     "PLP229",
+     "CL340",
+     "CB0734",
+     "PS208",
+     "DNp05"
+    ]
+   },
+   "controller": "brain_sacc",
+   "agents": 8,
+   "T_s": 30.0,
+   "posts": 100,
+   "seed": 0,
+   "loom_gain": 1.0,
+   "side_gain": {
+    "L": 0.7925,
+    "R": 1.0
+   },
+   "reflex_thr": 0.3,
+   "silenced_neurons": 30,
+   "collisions_per_agent": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "collisions_per_100m": 0.0,
+   "agents_without_collision": 8,
+   "saccades_per_s": 1.363,
+   "saccade_left_fraction": 0.459,
+   "mean_abs_yaw_rate": 1.495,
+   "mean_abs_cmd": 1.309,
+   "median_min_clearance_m": 1.417,
+   "wall_s": 1068.8
+  },
+  {
+   "condition": "PLP060",
+   "spec": {
+    "silence": [
+     "PLP060"
+    ]
+   },
+   "controller": "brain_sacc",
+   "agents": 8,
+   "T_s": 30.0,
+   "posts": 100,
+   "seed": 0,
+   "loom_gain": 1.0,
+   "side_gain": {
+    "L": 0.7925,
+    "R": 1.0
+   },
+   "reflex_thr": 0.3,
+   "silenced_neurons": 2,
+   "collisions_per_agent": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "collisions_per_100m": 0.0,
+   "agents_without_collision": 8,
+   "saccades_per_s": 1.137,
+   "saccade_left_fraction": 0.451,
+   "mean_abs_yaw_rate": 1.279,
+   "mean_abs_cmd": 1.091,
+   "median_min_clearance_m": 1.527,
+   "wall_s": 1068.8
+  },
+  {
+   "condition": "PLP034",
+   "spec": {
+    "silence": [
+     "PLP034"
+    ]
+   },
+   "controller": "brain_sacc",
+   "agents": 8,
+   "T_s": 30.0,
+   "posts": 100,
+   "seed": 0,
+   "loom_gain": 1.0,
+   "side_gain": {
+    "L": 0.7925,
+    "R": 1.0
+   },
+   "reflex_thr": 0.3,
+   "silenced_neurons": 2,
+   "collisions_per_agent": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "collisions_per_100m": 0.0,
+   "agents_without_collision": 8,
+   "saccades_per_s": 1.188,
+   "saccade_left_fraction": 0.502,
+   "mean_abs_yaw_rate": 1.33,
+   "mean_abs_cmd": 1.14,
+   "median_min_clearance_m": 1.45,
+   "wall_s": 1068.8
+  },
+  {
+   "condition": "inh3",
+   "spec": {
+    "silence": [
+     "PLP060",
+     "PLP034",
+     "PVLP024"
+    ]
+   },
+   "controller": "brain_sacc",
+   "agents": 8,
+   "T_s": 30.0,
+   "posts": 100,
+   "seed": 0,
+   "loom_gain": 1.0,
+   "side_gain": {
+    "L": 0.7925,
+    "R": 1.0
+   },
+   "reflex_thr": 0.3,
+   "silenced_neurons": 7,
+   "collisions_per_agent": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "collisions_per_100m": 0.0,
+   "agents_without_collision": 8,
+   "saccades_per_s": 1.121,
+   "saccade_left_fraction": 0.476,
+   "mean_abs_yaw_rate": 1.266,
+   "mean_abs_cmd": 1.068,
+   "median_min_clearance_m": 1.493,
+   "wall_s": 1068.8
+  },
+  {
+   "condition": "exc6",
+   "spec": {
+    "silence": [
+     "CB4102",
+     "PLP229",
+     "CL340",
+     "CB0734",
+     "PS208",
+     "DNp05"
+    ]
+   },
+   "controller": "straight",
+   "agents": 8,
+   "T_s": 30.0,
+   "posts": 100,
+   "seed": 0,
+   "loom_gain": 1.0,
+   "side_gain": {
+    "L": 0.7925,
+    "R": 1.0
+   },
+   "reflex_thr": 0.3,
+   "silenced_neurons": 0,
+   "collisions_per_agent": [
+    3,
+    2,
+    3,
+    2,
+    1,
+    2,
+    1,
+    3
+   ],
+   "collisions_per_100m": 14.17,
+   "agents_without_collision": 0,
+   "saccades_per_s": 0.0,
+   "saccade_left_fraction": null,
+   "mean_abs_yaw_rate": 0.245,
+   "mean_abs_cmd": 0.0,
+   "median_min_clearance_m": 0.958,
+   "wall_s": 2.2
+  },
+  {
+   "condition": "PLP060",
+   "spec": {
+    "silence": [
+     "PLP060"
+    ]
+   },
+   "controller": "straight",
+   "agents": 8,
+   "T_s": 30.0,
+   "posts": 100,
+   "seed": 0,
+   "loom_gain": 1.0,
+   "side_gain": {
+    "L": 0.7925,
+    "R": 1.0
+   },
+   "reflex_thr": 0.3,
+   "silenced_neurons": 0,
+   "collisions_per_agent": [
+    3,
+    2,
+    3,
+    2,
+    1,
+    2,
+    1,
+    3
+   ],
+   "collisions_per_100m": 14.17,
+   "agents_without_collision": 0,
+   "saccades_per_s": 0.0,
+   "saccade_left_fraction": null,
+   "mean_abs_yaw_rate": 0.245,
+   "mean_abs_cmd": 0.0,
+   "median_min_clearance_m": 0.958,
+   "wall_s": 2.2
+  },
+  {
+   "condition": "PLP034",
+   "spec": {
+    "silence": [
+     "PLP034"
+    ]
+   },
+   "controller": "straight",
+   "agents": 8,
+   "T_s": 30.0,
+   "posts": 100,
+   "seed": 0,
+   "loom_gain": 1.0,
+   "side_gain": {
+    "L": 0.7925,
+    "R": 1.0
+   },
+   "reflex_thr": 0.3,
+   "silenced_neurons": 0,
+   "collisions_per_agent": [
+    3,
+    2,
+    3,
+    2,
+    1,
+    2,
+    1,
+    3
+   ],
+   "collisions_per_100m": 14.17,
+   "agents_without_collision": 0,
+   "saccades_per_s": 0.0,
+   "saccade_left_fraction": null,
+   "mean_abs_yaw_rate": 0.245,
+   "mean_abs_cmd": 0.0,
+   "median_min_clearance_m": 0.958,
+   "wall_s": 2.2
+  },
+  {
+   "condition": "inh3",
+   "spec": {
+    "silence": [
+     "PLP060",
+     "PLP034",
+     "PVLP024"
+    ]
+   },
+   "controller": "straight",
+   "agents": 8,
+   "T_s": 30.0,
+   "posts": 100,
+   "seed": 0,
+   "loom_gain": 1.0,
+   "side_gain": {
+    "L": 0.7925,
+    "R": 1.0
+   },
+   "reflex_thr": 0.3,
+   "silenced_neurons": 0,
+   "collisions_per_agent": [
+    3,
+    2,
+    3,
+    2,
+    1,
+    2,
+    1,
+    3
+   ],
+   "collisions_per_100m": 14.17,
+   "agents_without_collision": 0,
+   "saccades_per_s": 0.0,
+   "saccade_left_fraction": null,
+   "mean_abs_yaw_rate": 0.245,
+   "mean_abs_cmd": 0.0,
+   "median_min_clearance_m": 0.958,
+   "wall_s": 2.2
+  }
+ ],
+ "paired": {}
+}

@@ -1,0 +1,350 @@
+{
+ "runs": [
+  {
+   "tag": "forest_s1_kin_reflex",
+   "kind": "reflex",
+   "world": "forest_s1_kin",
+   "drones": 5,
+   "ticks": 11521,
+   "sim_s": 103.69,
+   "stale_ticks": 884,
+   "per_drone": {
+    "tree_contacts": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "drone_contacts": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reached_goal": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "time_to_goal_s": [
+     91.32,
+     96.77,
+     98.21,
+     101.27,
+     103.68
+    ],
+    "path_m": [
+     38.810001373291016,
+     41.0099983215332,
+     41.709999084472656,
+     42.08000183105469,
+     42.81999969482422
+    ],
+    "min_tree_clearance_m": [
+     0.29,
+     0.121,
+     0.235,
+     0.131,
+     0.175
+    ],
+    "saccades": [
+     5,
+     8,
+     12,
+     8,
+     7
+    ],
+    "formation_error_median_m": [
+     null,
+     0.182,
+     3.284,
+     0.206,
+     0.168
+    ],
+    "formation_error_p90_m": [
+     null,
+     0.846,
+     3.659,
+     0.58,
+     1.354
+    ]
+   },
+   "tree_contacts_per_100m": 0.0,
+   "drone_contacts_per_100m": 0.0,
+   "drones_clean_and_through": 5,
+   "saccades_per_s": 0.077,
+   "formation_error_median_m": 0.25,
+   "formation_hold": true
+  },
+  {
+   "tag": "forest_s1_kin_straight",
+   "kind": "straight",
+   "world": "forest_s1_kin",
+   "drones": 5,
+   "ticks": 11039,
+   "sim_s": 99.35,
+   "stale_ticks": 503,
+   "per_drone": {
+    "tree_contacts": [
+     6,
+     0,
+     4,
+     6,
+     1
+    ],
+    "drone_contacts": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reached_goal": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "time_to_goal_s": [
+     89.42,
+     94.87,
+     94.89,
+     99.34,
+     99.34
+    ],
+    "path_m": [
+     38.0099983215332,
+     39.5,
+     39.5099983215332,
+     41.0,
+     41.0
+    ],
+    "min_tree_clearance_m": [
+     -0.254,
+     0.101,
+     -0.269,
+     -0.312,
+     -0.172
+    ],
+    "saccades": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "formation_error_median_m": [
+     null,
+     0.078,
+     0.078,
+     0.078,
+     0.078
+    ],
+    "formation_error_p90_m": [
+     null,
+     0.095,
+     0.089,
+     0.089,
+     0.091
+    ]
+   },
+   "tree_contacts_per_100m": 8.54,
+   "drone_contacts_per_100m": 0.0,
+   "drones_clean_and_through": 1,
+   "saccades_per_s": 0.0,
+   "formation_error_median_m": 0.078,
+   "formation_hold": true
+  },
+  {
+   "tag": "forest_s1_kin_brain_sacc",
+   "kind": "brain_sacc",
+   "world": "forest_s1_kin",
+   "drones": 5,
+   "ticks": 13333,
+   "sim_s": 120.0,
+   "stale_ticks": 32,
+   "per_drone": {
+    "tree_contacts": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "drone_contacts": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reached_goal": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "time_to_goal_s": [
+     NaN,
+     NaN,
+     116.77,
+     109.3,
+     113.0
+    ],
+    "path_m": [
+     50.9900016784668,
+     50.279998779296875,
+     49.560001373291016,
+     46.33000183105469,
+     47.75
+    ],
+    "min_tree_clearance_m": [
+     1.032,
+     0.534,
+     1.098,
+     0.497,
+     1.105
+    ],
+    "saccades": [
+     44,
+     47,
+     34,
+     26,
+     24
+    ],
+    "formation_error_median_m": [
+     null,
+     18.236,
+     3.445,
+     5.292,
+     3.117
+    ],
+    "formation_error_p90_m": [
+     null,
+     19.572,
+     3.45,
+     6.173,
+     3.121
+    ]
+   },
+   "tree_contacts_per_100m": 0.0,
+   "drone_contacts_per_100m": 0.0,
+   "drones_clean_and_through": 3,
+   "saccades_per_s": 0.292,
+   "formation_error_median_m": 3.447,
+   "formation_hold": true
+  },
+  {
+   "tag": "forest_s1_kin_brain_rule",
+   "kind": "brain_rule",
+   "world": "forest_s1_kin",
+   "drones": 5,
+   "ticks": 13333,
+   "sim_s": 120.0,
+   "stale_ticks": 39,
+   "per_drone": {
+    "tree_contacts": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "drone_contacts": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reached_goal": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "time_to_goal_s": [
+     NaN,
+     NaN,
+     116.92,
+     109.32,
+     112.99
+    ],
+    "path_m": [
+     50.900001525878906,
+     50.209999084472656,
+     49.560001373291016,
+     46.34000015258789,
+     47.75
+    ],
+    "min_tree_clearance_m": [
+     1.032,
+     0.475,
+     1.098,
+     0.496,
+     1.105
+    ],
+    "saccades": [
+     44,
+     45,
+     34,
+     26,
+     24
+    ],
+    "formation_error_median_m": [
+     null,
+     18.184,
+     3.445,
+     5.188,
+     3.117
+    ],
+    "formation_error_p90_m": [
+     null,
+     19.465,
+     3.449,
+     6.064,
+     3.121
+    ]
+   },
+   "tree_contacts_per_100m": 0.0,
+   "drone_contacts_per_100m": 0.0,
+   "drones_clean_and_through": 3,
+   "saccades_per_s": 0.288,
+   "formation_error_median_m": 3.447,
+   "formation_hold": true
+  }
+ ],
+ "paired": {
+  "brain_sacc_minus_brain_rule": {
+   "mean_contacts_per_drone": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n_drones": 5
+  },
+  "brain_sacc_minus_reflex": {
+   "mean_contacts_per_drone": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n_drones": 5
+  },
+  "brain_sacc_minus_straight": {
+   "mean_contacts_per_drone": -3.4,
+   "ci95": [
+    -5.6,
+    -1.2
+   ],
+   "n_drones": 5
+  }
+ }
+}

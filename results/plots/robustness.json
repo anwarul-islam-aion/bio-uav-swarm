@@ -1,0 +1,11 @@
+{
+ "figure": "robustness",
+ "generated": "2026-11-26 07:24",
+ "inputs_found": [
+  "results/stageA/robust_t1.json"
+ ],
+ "panels": {
+  "all": "mean collisions/100 m per agent, 95% bootstrap CI over agents; brain gain 0.1, reflex thr 0.3, side gain 0.7925,1, 16 agents per condition"
+ },
+ "layout": "two-column plot sizes"
+}

@@ -1,0 +1,1662 @@
+{
+ "graph": "malecns_sig",
+ "null_seed": -1,
+ "seeds": 3,
+ "selector_sizes": {
+  "MN9": 2,
+  "GF": 2,
+  "sugar": 34,
+  "bitter": 38,
+  "loom": 311
+ },
+ "rows": [
+  {
+   "gain": "dm",
+   "w_syn_mV": 0.1439,
+   "gain_equiv": 0.523,
+   "sfa_b": 0.0,
+   "tasks": {
+    "stability": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "network_rate[baseline] < 0.5",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "active_fraction[baseline] < 0.01",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      }
+     },
+     "wall_s": 17.2,
+     "fallback_blocks": 0
+    },
+    "sugar_to_proboscis": {
+     "score": 0.6666666666666666,
+     "checks": [
+      {
+       "check": "rate[sugar] > 5",
+       "pass": false,
+       "values": [
+        2.7273,
+        5.4545,
+        8.1818
+       ]
+      },
+      {
+       "check": "rate[sugar]/rate[baseline] > 5",
+       "pass": true,
+       "values": [
+        2728.2727,
+        5455.5455,
+        8182.818
+       ],
+       "saturated_or_floored": false
+      },
+      {
+       "check": "active_fraction[sugar] < 0.1",
+       "pass": true,
+       "values": [
+        0.0013,
+        0.0017,
+        0.0016
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      },
+      "sugar": {
+       "rate": 5.4545,
+       "network_rate": 0.0462,
+       "active_fraction": 0.0016
+      }
+     },
+     "wall_s": 9.6,
+     "fallback_blocks": 0
+    },
+    "bitter_suppression": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "rate[sugar] > 5",
+       "pass": true,
+       "values": [
+        8.1818,
+        10.9091,
+        13.6364
+       ]
+      },
+      {
+       "check": "rate[sugar_plus_bitter]/rate[sugar] < 0.5",
+       "pass": true,
+       "values": [
+        0.0001,
+        0.0001,
+        0.0001
+       ],
+       "saturated_or_floored": false
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "sugar": {
+       "rate": 10.9091,
+       "network_rate": 0.0487,
+       "active_fraction": 0.0016
+      },
+      "sugar_plus_bitter": {
+       "rate": 0.0,
+       "network_rate": 0.1367,
+       "active_fraction": 0.0039
+      }
+     },
+     "wall_s": 8.1,
+     "fallback_blocks": 0
+    },
+    "looming_to_giant_fiber": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "rate[loom] > 5",
+       "pass": true,
+       "values": [
+        273.2143,
+        271.4286,
+        271.4286
+       ]
+      },
+      {
+       "check": "rate[loom]/rate[baseline] > 5",
+       "pass": true,
+       "values": [
+        273215.2944,
+        271429.5583,
+        271429.5583
+       ],
+       "saturated_or_floored": false
+      },
+      {
+       "check": "active_fraction[loom] < 0.1",
+       "pass": true,
+       "values": [
+        0.0213,
+        0.0219,
+        0.0208
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      },
+      "loom": {
+       "rate": 272.0238,
+       "network_rate": 1.0186,
+       "active_fraction": 0.0213
+      }
+     },
+     "wall_s": 5.0,
+     "fallback_blocks": 0
+    },
+    "taste_specificity": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "rate[bitter] < 2",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "active_fraction[bitter] < 0.1",
+       "pass": true,
+       "values": [
+        0.0032,
+        0.0032,
+        0.0031
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "bitter": {
+       "rate": 0.0,
+       "network_rate": 0.103,
+       "active_fraction": 0.0032
+      }
+     },
+     "wall_s": 6.3,
+     "fallback_blocks": 0
+    }
+   },
+   "core_score": 0.933,
+   "checks_passed": "11/12"
+  },
+  {
+   "gain": "dm",
+   "w_syn_mV": 0.1439,
+   "gain_equiv": 0.523,
+   "sfa_b": 2.0,
+   "tasks": {
+    "stability": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "network_rate[baseline] < 0.5",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "active_fraction[baseline] < 0.01",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      }
+     },
+     "wall_s": 4.3,
+     "fallback_blocks": 0
+    },
+    "sugar_to_proboscis": {
+     "score": 0.3333333333333333,
+     "checks": [
+      {
+       "check": "rate[sugar] > 5",
+       "pass": false,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "rate[sugar]/rate[baseline] > 5",
+       "pass": false,
+       "values": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "saturated_or_floored": true
+      },
+      {
+       "check": "active_fraction[sugar] < 0.1",
+       "pass": true,
+       "values": [
+        0.0009,
+        0.0008,
+        0.0008
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      },
+      "sugar": {
+       "rate": 0.0,
+       "network_rate": 0.027,
+       "active_fraction": 0.0008
+      }
+     },
+     "wall_s": 9.6,
+     "fallback_blocks": 0
+    },
+    "bitter_suppression": {
+     "score": 0.0,
+     "checks": [
+      {
+       "check": "rate[sugar] > 5",
+       "pass": false,
+       "values": [
+        0.9091,
+        1.8182,
+        0.0
+       ]
+      },
+      {
+       "check": "rate[sugar_plus_bitter]/rate[sugar] < 0.5",
+       "pass": false,
+       "values": [
+        0.0011,
+        0.0005,
+        1.0
+       ],
+       "saturated_or_floored": true
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "sugar": {
+       "rate": 0.9091,
+       "network_rate": 0.0266,
+       "active_fraction": 0.0009
+      },
+      "sugar_plus_bitter": {
+       "rate": 0.0,
+       "network_rate": 0.0601,
+       "active_fraction": 0.0017
+      }
+     },
+     "wall_s": 8.6,
+     "fallback_blocks": 0
+    },
+    "looming_to_giant_fiber": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "rate[loom] > 5",
+       "pass": true,
+       "values": [
+        235.7143,
+        232.1429,
+        233.9286
+       ]
+      },
+      {
+       "check": "rate[loom]/rate[baseline] > 5",
+       "pass": true,
+       "values": [
+        235715.2792,
+        232143.8528,
+        233929.5736
+       ],
+       "saturated_or_floored": false
+      },
+      {
+       "check": "active_fraction[loom] < 0.1",
+       "pass": true,
+       "values": [
+        0.014,
+        0.014,
+        0.0144
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      },
+      "loom": {
+       "rate": 233.9286,
+       "network_rate": 0.5571,
+       "active_fraction": 0.0141
+      }
+     },
+     "wall_s": 5.2,
+     "fallback_blocks": 0
+    },
+    "taste_specificity": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "rate[bitter] < 2",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "active_fraction[bitter] < 0.1",
+       "pass": true,
+       "values": [
+        0.001,
+        0.0009,
+        0.001
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "bitter": {
+       "rate": 0.0,
+       "network_rate": 0.0342,
+       "active_fraction": 0.001
+      }
+     },
+     "wall_s": 6.5,
+     "fallback_blocks": 0
+    }
+   },
+   "core_score": 0.667,
+   "checks_passed": "8/12"
+  },
+  {
+   "gain": "0.45",
+   "w_syn_mV": 0.1238,
+   "gain_equiv": 0.45,
+   "sfa_b": 0.0,
+   "tasks": {
+    "stability": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "network_rate[baseline] < 0.5",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "active_fraction[baseline] < 0.01",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      }
+     },
+     "wall_s": 3.1,
+     "fallback_blocks": 0
+    },
+    "sugar_to_proboscis": {
+     "score": 0.3333333333333333,
+     "checks": [
+      {
+       "check": "rate[sugar] > 5",
+       "pass": false,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "rate[sugar]/rate[baseline] > 5",
+       "pass": false,
+       "values": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "saturated_or_floored": true
+      },
+      {
+       "check": "active_fraction[sugar] < 0.1",
+       "pass": true,
+       "values": [
+        0.0009,
+        0.0009,
+        0.0009
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      },
+      "sugar": {
+       "rate": 0.0,
+       "network_rate": 0.037,
+       "active_fraction": 0.0009
+      }
+     },
+     "wall_s": 8.0,
+     "fallback_blocks": 0
+    },
+    "bitter_suppression": {
+     "score": 0.0,
+     "checks": [
+      {
+       "check": "rate[sugar] > 5",
+       "pass": false,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "rate[sugar_plus_bitter]/rate[sugar] < 0.5",
+       "pass": false,
+       "values": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "saturated_or_floored": true
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "sugar": {
+       "rate": 0.0,
+       "network_rate": 0.0358,
+       "active_fraction": 0.0009
+      },
+      "sugar_plus_bitter": {
+       "rate": 0.0,
+       "network_rate": 0.0878,
+       "active_fraction": 0.0018
+      }
+     },
+     "wall_s": 8.1,
+     "fallback_blocks": 0
+    },
+    "looming_to_giant_fiber": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "rate[loom] > 5",
+       "pass": true,
+       "values": [
+        260.7143,
+        262.5,
+        262.5
+       ]
+      },
+      {
+       "check": "rate[loom]/rate[baseline] > 5",
+       "pass": true,
+       "values": [
+        260715.2944,
+        262501.0,
+        262501.0
+       ],
+       "saturated_or_floored": false
+      },
+      {
+       "check": "active_fraction[loom] < 0.1",
+       "pass": true,
+       "values": [
+        0.0131,
+        0.0136,
+        0.0137
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      },
+      "loom": {
+       "rate": 261.9048,
+       "network_rate": 0.7829,
+       "active_fraction": 0.0135
+      }
+     },
+     "wall_s": 5.0,
+     "fallback_blocks": 0
+    },
+    "taste_specificity": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "rate[bitter] < 2",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "active_fraction[bitter] < 0.1",
+       "pass": true,
+       "values": [
+        0.0011,
+        0.0011,
+        0.0011
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "bitter": {
+       "rate": 0.0,
+       "network_rate": 0.0581,
+       "active_fraction": 0.0011
+      }
+     },
+     "wall_s": 6.3,
+     "fallback_blocks": 0
+    }
+   },
+   "core_score": 0.667,
+   "checks_passed": "8/12"
+  },
+  {
+   "gain": "0.45",
+   "w_syn_mV": 0.1238,
+   "gain_equiv": 0.45,
+   "sfa_b": 2.0,
+   "tasks": {
+    "stability": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "network_rate[baseline] < 0.5",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "active_fraction[baseline] < 0.01",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      }
+     },
+     "wall_s": 3.2,
+     "fallback_blocks": 0
+    },
+    "sugar_to_proboscis": {
+     "score": 0.3333333333333333,
+     "checks": [
+      {
+       "check": "rate[sugar] > 5",
+       "pass": false,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "rate[sugar]/rate[baseline] > 5",
+       "pass": false,
+       "values": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "saturated_or_floored": true
+      },
+      {
+       "check": "active_fraction[sugar] < 0.1",
+       "pass": true,
+       "values": [
+        0.0006,
+        0.0007,
+        0.0006
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      },
+      "sugar": {
+       "rate": 0.0,
+       "network_rate": 0.0246,
+       "active_fraction": 0.0006
+      }
+     },
+     "wall_s": 8.5,
+     "fallback_blocks": 0
+    },
+    "bitter_suppression": {
+     "score": 0.0,
+     "checks": [
+      {
+       "check": "rate[sugar] > 5",
+       "pass": false,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "rate[sugar_plus_bitter]/rate[sugar] < 0.5",
+       "pass": false,
+       "values": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "saturated_or_floored": true
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "sugar": {
+       "rate": 0.0,
+       "network_rate": 0.024,
+       "active_fraction": 0.0006
+      },
+      "sugar_plus_bitter": {
+       "rate": 0.0,
+       "network_rate": 0.0549,
+       "active_fraction": 0.0014
+      }
+     },
+     "wall_s": 8.5,
+     "fallback_blocks": 0
+    },
+    "looming_to_giant_fiber": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "rate[loom] > 5",
+       "pass": true,
+       "values": [
+        221.4286,
+        223.2143,
+        223.2143
+       ]
+      },
+      {
+       "check": "rate[loom]/rate[baseline] > 5",
+       "pass": true,
+       "values": [
+        221429.5736,
+        223215.2792,
+        223215.2792
+       ],
+       "saturated_or_floored": false
+      },
+      {
+       "check": "active_fraction[loom] < 0.1",
+       "pass": true,
+       "values": [
+        0.0106,
+        0.0108,
+        0.0109
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      },
+      "loom": {
+       "rate": 222.619,
+       "network_rate": 0.4921,
+       "active_fraction": 0.0108
+      }
+     },
+     "wall_s": 5.2,
+     "fallback_blocks": 0
+    },
+    "taste_specificity": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "rate[bitter] < 2",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "active_fraction[bitter] < 0.1",
+       "pass": true,
+       "values": [
+        0.0008,
+        0.0008,
+        0.0009
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "bitter": {
+       "rate": 0.0,
+       "network_rate": 0.0308,
+       "active_fraction": 0.0008
+      }
+     },
+     "wall_s": 6.5,
+     "fallback_blocks": 0
+    }
+   },
+   "core_score": 0.667,
+   "checks_passed": "8/12"
+  },
+  {
+   "gain": "0.50",
+   "w_syn_mV": 0.1375,
+   "gain_equiv": 0.5,
+   "sfa_b": 0.0,
+   "tasks": {
+    "stability": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "network_rate[baseline] < 0.5",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "active_fraction[baseline] < 0.01",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      }
+     },
+     "wall_s": 3.1,
+     "fallback_blocks": 0
+    },
+    "sugar_to_proboscis": {
+     "score": 0.6666666666666666,
+     "checks": [
+      {
+       "check": "rate[sugar] > 5",
+       "pass": false,
+       "values": [
+        2.7273,
+        2.7273,
+        3.6364
+       ]
+      },
+      {
+       "check": "rate[sugar]/rate[baseline] > 5",
+       "pass": true,
+       "values": [
+        2728.2727,
+        2728.2727,
+        3637.3635
+       ],
+       "saturated_or_floored": false
+      },
+      {
+       "check": "active_fraction[sugar] < 0.1",
+       "pass": true,
+       "values": [
+        0.0012,
+        0.0014,
+        0.0012
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      },
+      "sugar": {
+       "rate": 3.0303,
+       "network_rate": 0.0434,
+       "active_fraction": 0.0013
+      }
+     },
+     "wall_s": 8.0,
+     "fallback_blocks": 0
+    },
+    "bitter_suppression": {
+     "score": 0.0,
+     "checks": [
+      {
+       "check": "rate[sugar] > 5",
+       "pass": false,
+       "values": [
+        6.3636,
+        1.8182,
+        4.5455
+       ]
+      },
+      {
+       "check": "rate[sugar_plus_bitter]/rate[sugar] < 0.5",
+       "pass": false,
+       "values": [
+        0.0002,
+        0.0005,
+        0.0002
+       ],
+       "saturated_or_floored": true
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "sugar": {
+       "rate": 4.2424,
+       "network_rate": 0.0426,
+       "active_fraction": 0.0013
+      },
+      "sugar_plus_bitter": {
+       "rate": 0.0,
+       "network_rate": 0.1117,
+       "active_fraction": 0.003
+      }
+     },
+     "wall_s": 8.1,
+     "fallback_blocks": 0
+    },
+    "looming_to_giant_fiber": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "rate[loom] > 5",
+       "pass": true,
+       "values": [
+        269.6429,
+        267.8571,
+        269.6429
+       ]
+      },
+      {
+       "check": "rate[loom]/rate[baseline] > 5",
+       "pass": true,
+       "values": [
+        269643.8528,
+        267858.1472,
+        269643.8528
+       ],
+       "saturated_or_floored": false
+      },
+      {
+       "check": "active_fraction[loom] < 0.1",
+       "pass": true,
+       "values": [
+        0.0197,
+        0.0186,
+        0.0202
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      },
+      "loom": {
+       "rate": 269.0476,
+       "network_rate": 0.9368,
+       "active_fraction": 0.0195
+      }
+     },
+     "wall_s": 5.0,
+     "fallback_blocks": 0
+    },
+    "taste_specificity": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "rate[bitter] < 2",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "active_fraction[bitter] < 0.1",
+       "pass": true,
+       "values": [
+        0.0024,
+        0.0026,
+        0.0027
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "bitter": {
+       "rate": 0.0,
+       "network_rate": 0.0829,
+       "active_fraction": 0.0026
+      }
+     },
+     "wall_s": 6.3,
+     "fallback_blocks": 0
+    }
+   },
+   "core_score": 0.733,
+   "checks_passed": "9/12"
+  },
+  {
+   "gain": "0.50",
+   "w_syn_mV": 0.1375,
+   "gain_equiv": 0.5,
+   "sfa_b": 2.0,
+   "tasks": {
+    "stability": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "network_rate[baseline] < 0.5",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "active_fraction[baseline] < 0.01",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      }
+     },
+     "wall_s": 3.2,
+     "fallback_blocks": 0
+    },
+    "sugar_to_proboscis": {
+     "score": 0.3333333333333333,
+     "checks": [
+      {
+       "check": "rate[sugar] > 5",
+       "pass": false,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "rate[sugar]/rate[baseline] > 5",
+       "pass": false,
+       "values": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "saturated_or_floored": true
+      },
+      {
+       "check": "active_fraction[sugar] < 0.1",
+       "pass": true,
+       "values": [
+        0.0008,
+        0.0009,
+        0.0008
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      },
+      "sugar": {
+       "rate": 0.0,
+       "network_rate": 0.0263,
+       "active_fraction": 0.0008
+      }
+     },
+     "wall_s": 8.5,
+     "fallback_blocks": 0
+    },
+    "bitter_suppression": {
+     "score": 0.0,
+     "checks": [
+      {
+       "check": "rate[sugar] > 5",
+       "pass": false,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "rate[sugar_plus_bitter]/rate[sugar] < 0.5",
+       "pass": false,
+       "values": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "saturated_or_floored": true
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "sugar": {
+       "rate": 0.0,
+       "network_rate": 0.0258,
+       "active_fraction": 0.0008
+      },
+      "sugar_plus_bitter": {
+       "rate": 0.0,
+       "network_rate": 0.0587,
+       "active_fraction": 0.0017
+      }
+     },
+     "wall_s": 8.6,
+     "fallback_blocks": 0
+    },
+    "looming_to_giant_fiber": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "rate[loom] > 5",
+       "pass": true,
+       "values": [
+        230.3571,
+        228.5714,
+        228.5714
+       ]
+      },
+      {
+       "check": "rate[loom]/rate[baseline] > 5",
+       "pass": true,
+       "values": [
+        230358.1472,
+        228572.4264,
+        228572.4264
+       ],
+       "saturated_or_floored": false
+      },
+      {
+       "check": "active_fraction[loom] < 0.1",
+       "pass": true,
+       "values": [
+        0.0131,
+        0.0129,
+        0.0132
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      },
+      "loom": {
+       "rate": 229.1667,
+       "network_rate": 0.5363,
+       "active_fraction": 0.0131
+      }
+     },
+     "wall_s": 5.2,
+     "fallback_blocks": 0
+    },
+    "taste_specificity": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "rate[bitter] < 2",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "active_fraction[bitter] < 0.1",
+       "pass": true,
+       "values": [
+        0.0009,
+        0.0009,
+        0.0009
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "bitter": {
+       "rate": 0.0,
+       "network_rate": 0.0331,
+       "active_fraction": 0.0009
+      }
+     },
+     "wall_s": 6.5,
+     "fallback_blocks": 0
+    }
+   },
+   "core_score": 0.667,
+   "checks_passed": "8/12"
+  },
+  {
+   "gain": "0.55",
+   "w_syn_mV": 0.1513,
+   "gain_equiv": 0.55,
+   "sfa_b": 0.0,
+   "tasks": {
+    "stability": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "network_rate[baseline] < 0.5",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "active_fraction[baseline] < 0.01",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      }
+     },
+     "wall_s": 3.1,
+     "fallback_blocks": 0
+    },
+    "sugar_to_proboscis": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "rate[sugar] > 5",
+       "pass": true,
+       "values": [
+        12.7273,
+        11.8182,
+        8.1818
+       ]
+      },
+      {
+       "check": "rate[sugar]/rate[baseline] > 5",
+       "pass": true,
+       "values": [
+        12728.272,
+        11819.182,
+        8182.818
+       ],
+       "saturated_or_floored": false
+      },
+      {
+       "check": "active_fraction[sugar] < 0.1",
+       "pass": true,
+       "values": [
+        0.0019,
+        0.0023,
+        0.0017
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      },
+      "sugar": {
+       "rate": 10.9091,
+       "network_rate": 0.052,
+       "active_fraction": 0.002
+      }
+     },
+     "wall_s": 8.0,
+     "fallback_blocks": 0
+    },
+    "bitter_suppression": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "rate[sugar] > 5",
+       "pass": true,
+       "values": [
+        8.1818,
+        11.8182,
+        22.7273
+       ]
+      },
+      {
+       "check": "rate[sugar_plus_bitter]/rate[sugar] < 0.5",
+       "pass": true,
+       "values": [
+        0.0001,
+        0.0001,
+        0.0
+       ],
+       "saturated_or_floored": false
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "sugar": {
+       "rate": 14.2424,
+       "network_rate": 0.0542,
+       "active_fraction": 0.0022
+      },
+      "sugar_plus_bitter": {
+       "rate": 0.0,
+       "network_rate": 0.2739,
+       "active_fraction": 0.017
+      }
+     },
+     "wall_s": 8.3,
+     "fallback_blocks": 0
+    },
+    "looming_to_giant_fiber": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "rate[loom] > 5",
+       "pass": true,
+       "values": [
+        275.0,
+        276.7857,
+        275.0
+       ]
+      },
+      {
+       "check": "rate[loom]/rate[baseline] > 5",
+       "pass": true,
+       "values": [
+        275001.0,
+        276786.7056,
+        275001.0
+       ],
+       "saturated_or_floored": false
+      },
+      {
+       "check": "active_fraction[loom] < 0.1",
+       "pass": true,
+       "values": [
+        0.0258,
+        0.024,
+        0.0239
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      },
+      "loom": {
+       "rate": 275.5952,
+       "network_rate": 1.1323,
+       "active_fraction": 0.0246
+      }
+     },
+     "wall_s": 5.0,
+     "fallback_blocks": 0
+    },
+    "taste_specificity": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "rate[bitter] < 2",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "active_fraction[bitter] < 0.1",
+       "pass": true,
+       "values": [
+        0.0038,
+        0.0037,
+        0.0038
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "bitter": {
+       "rate": 0.0,
+       "network_rate": 0.1242,
+       "active_fraction": 0.0038
+      }
+     },
+     "wall_s": 6.4,
+     "fallback_blocks": 0
+    }
+   },
+   "core_score": 1.0,
+   "checks_passed": "12/12"
+  },
+  {
+   "gain": "0.55",
+   "w_syn_mV": 0.1513,
+   "gain_equiv": 0.55,
+   "sfa_b": 2.0,
+   "tasks": {
+    "stability": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "network_rate[baseline] < 0.5",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "active_fraction[baseline] < 0.01",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      }
+     },
+     "wall_s": 3.2,
+     "fallback_blocks": 0
+    },
+    "sugar_to_proboscis": {
+     "score": 0.3333333333333333,
+     "checks": [
+      {
+       "check": "rate[sugar] > 5",
+       "pass": false,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "rate[sugar]/rate[baseline] > 5",
+       "pass": false,
+       "values": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "saturated_or_floored": true
+      },
+      {
+       "check": "active_fraction[sugar] < 0.1",
+       "pass": true,
+       "values": [
+        0.0009,
+        0.001,
+        0.0009
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      },
+      "sugar": {
+       "rate": 0.0,
+       "network_rate": 0.0281,
+       "active_fraction": 0.0009
+      }
+     },
+     "wall_s": 8.5,
+     "fallback_blocks": 0
+    },
+    "bitter_suppression": {
+     "score": 0.0,
+     "checks": [
+      {
+       "check": "rate[sugar] > 5",
+       "pass": false,
+       "values": [
+        0.0,
+        1.8182,
+        0.0
+       ]
+      },
+      {
+       "check": "rate[sugar_plus_bitter]/rate[sugar] < 0.5",
+       "pass": false,
+       "values": [
+        1.0,
+        0.0005,
+        1.0
+       ],
+       "saturated_or_floored": true
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "sugar": {
+       "rate": 0.6061,
+       "network_rate": 0.0274,
+       "active_fraction": 0.001
+      },
+      "sugar_plus_bitter": {
+       "rate": 0.0,
+       "network_rate": 0.0623,
+       "active_fraction": 0.0019
+      }
+     },
+     "wall_s": 8.6,
+     "fallback_blocks": 0
+    },
+    "looming_to_giant_fiber": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "rate[loom] > 5",
+       "pass": true,
+       "values": [
+        235.7143,
+        237.5,
+        237.5
+       ]
+      },
+      {
+       "check": "rate[loom]/rate[baseline] > 5",
+       "pass": true,
+       "values": [
+        235715.2792,
+        237501.0,
+        237501.0
+       ],
+       "saturated_or_floored": false
+      },
+      {
+       "check": "active_fraction[loom] < 0.1",
+       "pass": true,
+       "values": [
+        0.0153,
+        0.0149,
+        0.0158
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "baseline": {
+       "rate": 0.0,
+       "network_rate": 0.0,
+       "active_fraction": 0.0
+      },
+      "loom": {
+       "rate": 236.9048,
+       "network_rate": 0.5811,
+       "active_fraction": 0.0153
+      }
+     },
+     "wall_s": 5.2,
+     "fallback_blocks": 0
+    },
+    "taste_specificity": {
+     "score": 1.0,
+     "checks": [
+      {
+       "check": "rate[bitter] < 2",
+       "pass": true,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "check": "active_fraction[bitter] < 0.1",
+       "pass": true,
+       "values": [
+        0.0012,
+        0.001,
+        0.0011
+       ]
+      }
+     ],
+     "measurements_mean_over_seeds": {
+      "bitter": {
+       "rate": 0.0,
+       "network_rate": 0.0356,
+       "active_fraction": 0.0011
+      }
+     },
+     "wall_s": 6.5,
+     "fallback_blocks": 0
+    }
+   },
+   "core_score": 0.667,
+   "checks_passed": "8/12"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "neurons_with_superclass_in_annotations": 166700,
+ "weights.feather": {
+  "rows": 151856684,
+  "scan_s": 8.9,
+  "rss_GB": 4.29,
+  "edges_superclass": 25582938,
+  "neurons_in_superclass_edges": 166483,
+  "edges_k5": 6242118,
+  "neurons_in_k5_edges": 165836,
+  "synapses_superclass": 124177617
+ },
+ "weights-significant-only.feather": {
+  "rows": 25568639,
+  "scan_s": 1.7,
+  "rss_GB": 3.69,
+  "edges_superclass": 25560079,
+  "neurons_in_superclass_edges": 164429,
+  "edges_k5": 6235088,
+  "neurons_in_k5_edges": 163821,
+  "synapses_superclass": 124013549
+ },
+ "malecns_sig": {
+  "source": "data/male_cns/v1.0/connectome-weights-male-cns-v1.0-minconf-0.5-significant-only.feather",
+  "load_s": 2.6,
+  "rows_in_file": 25568639,
+  "neurons": 166700,
+  "edges": 25560079,
+  "synapses_in_graph": 124013549,
+  "nt_missing": 178,
+  "inhibitory_neurons": 51371,
+  "csr_build_s": 3.91,
+  "csr_MB": 205.8,
+  "rss_GB": 1.89,
+  "w_syn_density_matched": 0.1453
+ },
+ "malecns_all": {
+  "source": "data/male_cns/v1.0/connectome-weights-male-cns-v1.0-minconf-0.5.feather",
+  "load_s": 9.0,
+  "rows_in_file": 151856684,
+  "neurons": 166700,
+  "edges": 25582938,
+  "synapses_in_graph": 124177617,
+  "nt_missing": 178,
+  "inhibitory_neurons": 51371,
+  "csr_build_s": 2.16,
+  "csr_MB": 206.0,
+  "rss_GB": 4.52,
+  "w_syn_density_matched": 0.1451
+ },
+ "reference": {
+  "edges": 25580000.0,
+  "neurons": 166483,
+  "edges_k5": 6240000.0,
+  "neurons_k5": 165536
+ },
+ "habib": {
+  "neurons": 165122,
+  "synapses": 124025046,
+  "w_syn": 0.1439
+ }
+}

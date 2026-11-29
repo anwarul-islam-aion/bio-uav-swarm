@@ -1,0 +1,61 @@
+{
+ "args": {
+  "host": "0.0.0.0",
+  "port": 5555,
+  "kind": "brain_sacc",
+  "loom_gain": 0.1,
+  "side_gain": "0.7925,1",
+  "reflex_thr": 0.3,
+  "r_sep": 0.3,
+  "rule": "auto",
+  "r3": false,
+  "bl_m": 0.4,
+  "v_fly": 3.91,
+  "speed": 0.5,
+  "rand_rate": 1.0,
+  "heading_hold": 1.0,
+  "hold_slots": "0,1,-1,1,-1",
+  "hold_spacing": 1.5,
+  "yoke_from": "",
+  "seed": 10,
+  "tag": "forest_s10_kin_d0.25_brain_sacc_lg0.1"
+ },
+ "ok": true,
+ "ticks": 11253,
+ "sim_s": 101.277,
+ "wall_s": 1163.0,
+ "saccades_per_drone": [
+  8,
+  12,
+  11,
+  12,
+  11
+ ],
+ "saccades_per_s": 0.107,
+ "left_fraction": 0.463,
+ "formation_hold": {
+  "slots": [
+   0,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "spacing": 1.5,
+  "anchor_in_view_frac": [
+   0.0,
+   0.815,
+   0.764,
+   0.78,
+   0.796
+  ],
+  "slot_error_median_m": [
+   null,
+   0.14,
+   0.152,
+   0.135,
+   0.18
+  ]
+ },
+ "rule": null
+}

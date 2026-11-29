@@ -1,0 +1,84 @@
+{
+ "args": {
+  "world_dir": "sim3d/worlds/forest_s10_kin_d0.25",
+  "tag": "forest_s10_kin_d0.25_brain_sacc_lg0.1",
+  "server": "172.25.112.1:5555",
+  "T": 120.0,
+  "speed": 0.5,
+  "k_z": 1.0,
+  "yaw_max": 6.283185307179586,
+  "loom_gain_cam": 0.586,
+  "base": 3,
+  "settle": 1.0,
+  "stepper": "gzpy",
+  "depth_is_range": false,
+  "wait_timeout": 10.0,
+  "grace": 0.3,
+  "max_stale": 50
+ },
+ "world": "sim3d/worlds/forest_s10_kin_d0.25",
+ "server_init": {
+  "ok": true,
+  "kind": "brain_sacc",
+  "rule": null,
+  "loom_gain": 0.1,
+  "side_gain": {
+   "L": 0.7925,
+   "R": 1.0
+  },
+  "formation_hold": {
+   "slots": [
+    0,
+    1,
+    -1,
+    1,
+    -1
+   ],
+   "spacing": 1.5
+  }
+ },
+ "server_close": {
+  "ok": true,
+  "ticks": 11253,
+  "sim_s": 101.277,
+  "wall_s": 1163.0,
+  "saccades_per_drone": [
+   8,
+   12,
+   11,
+   12,
+   11
+  ],
+  "saccades_per_s": 0.107,
+  "left_fraction": 0.463,
+  "formation_hold": {
+   "slots": [
+    0,
+    1,
+    -1,
+    1,
+    -1
+   ],
+   "spacing": 1.5,
+   "anchor_in_view_frac": [
+    0.0,
+    0.815,
+    0.764,
+    0.78,
+    0.796
+   ],
+   "slot_error_median_m": [
+    null,
+    0.14,
+    0.152,
+    0.135,
+    0.18
+   ]
+  }
+ },
+ "ticks": 11253,
+ "stale_ticks": 61,
+ "aborted": false,
+ "all_reached_goal": true,
+ "wall_s": 1142.2
+}

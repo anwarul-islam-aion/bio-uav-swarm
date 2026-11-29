@@ -1,0 +1,1761 @@
+{
+ "S3_main": {
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "table": {
+   "straight": {
+    "seeds": 3,
+    "agents": 48,
+    "collisions_per_100m": 13.33,
+    "agents_clean": 6,
+    "median_clearance_m": [
+     0.84,
+     0.838,
+     0.845
+    ],
+    "saccades_per_s": 0.0,
+    "left_fraction": null,
+    "left_fraction_ci95": null,
+    "effort_cmd_rad_s": 0.0
+   },
+   "reflex": {
+    "seeds": 3,
+    "agents": 48,
+    "collisions_per_100m": 0.28,
+    "agents_clean": 46,
+    "median_clearance_m": [
+     0.922,
+     0.899,
+     0.782
+    ],
+    "saccades_per_s": 0.057,
+    "left_fraction": 0.524,
+    "left_fraction_ci95": [
+     0.429,
+     0.62
+    ],
+    "effort_cmd_rad_s": 0.107
+   },
+   "reflex_thr0.3": {
+    "seeds": 3,
+    "agents": 48,
+    "collisions_per_100m": 0.0,
+    "agents_clean": 48,
+    "median_clearance_m": [
+     0.962,
+     0.918,
+     0.886
+    ],
+    "saccades_per_s": 0.11,
+    "left_fraction": 0.56,
+    "left_fraction_ci95": [
+     0.477,
+     0.641
+    ],
+    "effort_cmd_rad_s": 0.145
+   },
+   "brain_sacc": {
+    "seeds": 3,
+    "agents": 48,
+    "collisions_per_100m": 0.0,
+    "agents_clean": 48,
+    "median_clearance_m": [
+     1.561,
+     1.653,
+     1.498
+    ],
+    "saccades_per_s": 1.12,
+    "left_fraction": 0.489,
+    "left_fraction_ci95": [
+     0.467,
+     0.511
+    ],
+    "effort_cmd_rad_s": 1.074
+   },
+   "yoked_brain_sacc": {
+    "seeds": 3,
+    "agents": 48,
+    "collisions_per_100m": 9.17,
+    "agents_clean": 14,
+    "median_clearance_m": [
+     0.997,
+     1.041,
+     0.988
+    ],
+    "saccades_per_s": 1.12,
+    "left_fraction": 0.489,
+    "left_fraction_ci95": [
+     0.467,
+     0.511
+    ],
+    "effort_cmd_rad_s": 1.074
+   },
+   "rand_sacc": {
+    "seeds": 3,
+    "agents": 48,
+    "collisions_per_100m": 9.72,
+    "agents_clean": 12,
+    "median_clearance_m": [
+     1.072,
+     1.081,
+     0.987
+    ],
+    "saccades_per_s": 1.103,
+    "left_fraction": 0.5,
+    "left_fraction_ci95": [
+     0.478,
+     0.524
+    ],
+    "effort_cmd_rad_s": 1.06
+   },
+   "brain_sacc_null": {
+    "seeds": 3,
+    "agents": 48,
+    "collisions_per_100m": 13.33,
+    "agents_clean": 6,
+    "median_clearance_m": [
+     0.84,
+     0.838,
+     0.845
+    ],
+    "saccades_per_s": 0.0,
+    "left_fraction": null,
+    "left_fraction_ci95": null,
+    "effort_cmd_rad_s": 0.0
+   }
+  },
+  "paired_pooled": {
+   "brain_sacc_minus_straight": {
+    "mean": -2.0,
+    "ci95": [
+     -2.375,
+     -1.646
+    ],
+    "better": 42,
+    "worse": 0,
+    "n": 48,
+    "seeds": [
+     0,
+     1,
+     2
+    ]
+   },
+   "brain_sacc_minus_reflex": {
+    "mean": -0.042,
+    "ci95": [
+     -0.104,
+     0.0
+    ],
+    "better": 2,
+    "worse": 0,
+    "n": 48,
+    "seeds": [
+     0,
+     1,
+     2
+    ]
+   },
+   "brain_sacc_minus_reflex_thr0.3": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "better": 0,
+    "worse": 0,
+    "n": 48,
+    "seeds": [
+     0,
+     1,
+     2
+    ]
+   },
+   "brain_sacc_minus_yoked_brain_sacc": {
+    "mean": -1.375,
+    "ci95": [
+     -1.729,
+     -1.042
+    ],
+    "better": 34,
+    "worse": 0,
+    "n": 48,
+    "seeds": [
+     0,
+     1,
+     2
+    ]
+   },
+   "brain_sacc_minus_rand_sacc": {
+    "mean": -1.458,
+    "ci95": [
+     -1.833,
+     -1.104
+    ],
+    "better": 36,
+    "worse": 0,
+    "n": 48,
+    "seeds": [
+     0,
+     1,
+     2
+    ]
+   },
+   "brain_sacc_minus_brain_sacc_null": {
+    "mean": -2.0,
+    "ci95": [
+     -2.375,
+     -1.646
+    ],
+    "better": 42,
+    "worse": 0,
+    "n": 48,
+    "seeds": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  "shuffled_control_identical_to_straight": true
+ },
+ "S2_low_gain": {
+  "0.1": {
+   "brain": {
+    "collisions_per_100m": 0.0,
+    "agents_without_collision": 16,
+    "saccades_per_s": 0.11,
+    "saccade_left_fraction": 0.434,
+    "median_min_clearance_m": 0.88,
+    "left_fraction_ci95": [
+     0.271,
+     0.591
+    ],
+    "effort_cmd_rad_s": 0.106
+   },
+   "yoked_collisions_per_100m": 14.58,
+   "paired": {
+    "mean": -2.188,
+    "ci95": [
+     -2.5,
+     -1.812
+    ],
+    "better": 16,
+    "worse": 0,
+    "n": 16
+   }
+  },
+  "0.05": {
+   "brain": {
+    "collisions_per_100m": 7.5,
+    "agents_without_collision": 5,
+    "saccades_per_s": 0.062,
+    "saccade_left_fraction": 0.433,
+    "median_min_clearance_m": 0.822,
+    "left_fraction_ci95": [
+     0.267,
+     0.625
+    ],
+    "effort_cmd_rad_s": 0.06
+   },
+   "yoked_collisions_per_100m": 10.0,
+   "paired": {
+    "mean": -0.375,
+    "ci95": [
+     -1.125,
+     0.438
+    ],
+    "better": 9,
+    "worse": 4,
+    "n": 16
+   }
+  }
+ },
+ "S5_lesion": {
+  "table": {
+   "intact": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 8,
+     "saccades_per_s": 1.242,
+     "saccade_left_fraction": 0.463,
+     "median_min_clearance_m": 1.425,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 1.193
+    },
+    "straight": {
+     "collisions_per_100m": 14.17,
+     "agents_without_collision": 0,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.958,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "loom_all": {
+    "brain_sacc": {
+     "collisions_per_100m": 14.17,
+     "agents_without_collision": 0,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.958,
+     "silenced_neurons": 357,
+     "mean_abs_cmd": 0.0
+    },
+    "straight": {
+     "collisions_per_100m": 14.17,
+     "agents_without_collision": 0,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.958,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "LC4": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 8,
+     "saccades_per_s": 0.958,
+     "saccade_left_fraction": 0.53,
+     "median_min_clearance_m": 1.474,
+     "silenced_neurons": 126,
+     "mean_abs_cmd": 0.908
+    },
+    "straight": {
+     "collisions_per_100m": 14.17,
+     "agents_without_collision": 0,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.958,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "LPLC1": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 8,
+     "saccades_per_s": 0.804,
+     "saccade_left_fraction": 0.435,
+     "median_min_clearance_m": 1.382,
+     "silenced_neurons": 134,
+     "mean_abs_cmd": 0.768
+    },
+    "straight": {
+     "collisions_per_100m": 14.17,
+     "agents_without_collision": 0,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.958,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "LPLC4": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 8,
+     "saccades_per_s": 0.708,
+     "saccade_left_fraction": 0.359,
+     "median_min_clearance_m": 1.355,
+     "silenced_neurons": 97,
+     "mean_abs_cmd": 0.681
+    },
+    "straight": {
+     "collisions_per_100m": 14.17,
+     "agents_without_collision": 0,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.958,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "H2_HS": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 8,
+     "saccades_per_s": 1.417,
+     "saccade_left_fraction": 0.494,
+     "median_min_clearance_m": 1.425,
+     "silenced_neurons": 8,
+     "mean_abs_cmd": 1.358
+    },
+    "straight": {
+     "collisions_per_100m": 14.17,
+     "agents_without_collision": 0,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.958,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "CB4102": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 8,
+     "saccades_per_s": 1.05,
+     "saccade_left_fraction": 0.508,
+     "median_min_clearance_m": 1.41,
+     "silenced_neurons": 7,
+     "mean_abs_cmd": 1.007
+    },
+    "straight": {
+     "collisions_per_100m": 14.17,
+     "agents_without_collision": 0,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.958,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "PLP229": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 8,
+     "saccades_per_s": 1.392,
+     "saccade_left_fraction": 0.479,
+     "median_min_clearance_m": 1.414,
+     "silenced_neurons": 2,
+     "mean_abs_cmd": 1.338
+    },
+    "straight": {
+     "collisions_per_100m": 14.17,
+     "agents_without_collision": 0,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.958,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "CL340": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 8,
+     "saccades_per_s": 1.242,
+     "saccade_left_fraction": 0.463,
+     "median_min_clearance_m": 1.425,
+     "silenced_neurons": 4,
+     "mean_abs_cmd": 1.193
+    },
+    "straight": {
+     "collisions_per_100m": 14.17,
+     "agents_without_collision": 0,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.958,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "CB0734": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 8,
+     "saccades_per_s": 0.992,
+     "saccade_left_fraction": 0.441,
+     "median_min_clearance_m": 1.53,
+     "silenced_neurons": 4,
+     "mean_abs_cmd": 0.953
+    },
+    "straight": {
+     "collisions_per_100m": 14.17,
+     "agents_without_collision": 0,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.958,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "PS208": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 8,
+     "saccades_per_s": 1.05,
+     "saccade_left_fraction": 0.508,
+     "median_min_clearance_m": 1.41,
+     "silenced_neurons": 11,
+     "mean_abs_cmd": 1.007
+    },
+    "straight": {
+     "collisions_per_100m": 14.17,
+     "agents_without_collision": 0,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.958,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "DNp05": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 8,
+     "saccades_per_s": 1.288,
+     "saccade_left_fraction": 0.463,
+     "median_min_clearance_m": 1.459,
+     "silenced_neurons": 2,
+     "mean_abs_cmd": 1.235
+    },
+    "straight": {
+     "collisions_per_100m": 14.17,
+     "agents_without_collision": 0,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.958,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "exc6": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 8,
+     "saccades_per_s": 1.363,
+     "saccade_left_fraction": 0.459,
+     "median_min_clearance_m": 1.417,
+     "silenced_neurons": 30,
+     "mean_abs_cmd": 1.309
+    },
+    "straight": {
+     "collisions_per_100m": 14.17,
+     "agents_without_collision": 0,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.958,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "PLP060": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 8,
+     "saccades_per_s": 1.137,
+     "saccade_left_fraction": 0.451,
+     "median_min_clearance_m": 1.527,
+     "silenced_neurons": 2,
+     "mean_abs_cmd": 1.091
+    },
+    "straight": {
+     "collisions_per_100m": 14.17,
+     "agents_without_collision": 0,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.958,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "PLP034": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 8,
+     "saccades_per_s": 1.188,
+     "saccade_left_fraction": 0.502,
+     "median_min_clearance_m": 1.45,
+     "silenced_neurons": 2,
+     "mean_abs_cmd": 1.14
+    },
+    "straight": {
+     "collisions_per_100m": 14.17,
+     "agents_without_collision": 0,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.958,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "inh3": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 8,
+     "saccades_per_s": 1.121,
+     "saccade_left_fraction": 0.476,
+     "median_min_clearance_m": 1.493,
+     "silenced_neurons": 7,
+     "mean_abs_cmd": 1.068
+    },
+    "straight": {
+     "collisions_per_100m": 14.17,
+     "agents_without_collision": 0,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.958,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   }
+  },
+  "paired": {
+   "brain_sacc@loom_all_minus_brain_sacc@intact": {
+    "mean_diff_collisions_per_agent": 2.125,
+    "ci95": [
+     1.625,
+     2.625
+    ],
+    "agents_better": 0,
+    "agents_worse": 8
+   },
+   "brain_sacc@LC4_minus_brain_sacc@intact": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@LPLC1_minus_brain_sacc@intact": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@LPLC4_minus_brain_sacc@intact": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@H2_HS_minus_brain_sacc@intact": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@CB4102_minus_brain_sacc@intact": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@PLP229_minus_brain_sacc@intact": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@CL340_minus_brain_sacc@intact": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@CB0734_minus_brain_sacc@intact": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@PS208_minus_brain_sacc@intact": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@DNp05_minus_brain_sacc@intact": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@exc6_minus_brain_sacc@intact": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@PLP060_minus_brain_sacc@intact": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@PLP034_minus_brain_sacc@intact": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@inh3_minus_brain_sacc@intact": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   }
+  }
+ },
+ "S4_robust": {
+  "table": {
+   "base": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 16,
+     "saccades_per_s": 0.148,
+     "saccade_left_fraction": 0.451,
+     "median_min_clearance_m": 0.911,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.142
+    },
+    "yoked_brain_sacc": {
+     "collisions_per_100m": 14.17,
+     "agents_without_collision": 1,
+     "saccades_per_s": 0.148,
+     "saccade_left_fraction": 0.451,
+     "median_min_clearance_m": 0.92,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.142
+    },
+    "reflex": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 16,
+     "saccades_per_s": 0.135,
+     "saccade_left_fraction": 0.585,
+     "median_min_clearance_m": 0.908,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.171
+    },
+    "straight": {
+     "collisions_per_100m": 12.92,
+     "agents_without_collision": 1,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.893,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "noise0.05": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 16,
+     "saccades_per_s": 0.138,
+     "saccade_left_fraction": 0.47,
+     "median_min_clearance_m": 0.932,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.132
+    },
+    "yoked_brain_sacc": {
+     "collisions_per_100m": 13.33,
+     "agents_without_collision": 1,
+     "saccades_per_s": 0.138,
+     "saccade_left_fraction": 0.47,
+     "median_min_clearance_m": 0.912,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.132
+    },
+    "reflex": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 16,
+     "saccades_per_s": 0.225,
+     "saccade_left_fraction": 0.509,
+     "median_min_clearance_m": 1.067,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.275
+    },
+    "straight": {
+     "collisions_per_100m": 12.92,
+     "agents_without_collision": 1,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.893,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "noise0.1": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 16,
+     "saccades_per_s": 0.148,
+     "saccade_left_fraction": 0.366,
+     "median_min_clearance_m": 0.901,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.142
+    },
+    "yoked_brain_sacc": {
+     "collisions_per_100m": 13.75,
+     "agents_without_collision": 1,
+     "saccades_per_s": 0.148,
+     "saccade_left_fraction": 0.366,
+     "median_min_clearance_m": 0.924,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.142
+    },
+    "reflex": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 16,
+     "saccades_per_s": 1.573,
+     "saccade_left_fraction": 0.503,
+     "median_min_clearance_m": 1.511,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 1.575
+    },
+    "straight": {
+     "collisions_per_100m": 12.92,
+     "agents_without_collision": 1,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.893,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "noise0.2": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 16,
+     "saccades_per_s": 0.221,
+     "saccade_left_fraction": 0.396,
+     "median_min_clearance_m": 0.872,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.21
+    },
+    "yoked_brain_sacc": {
+     "collisions_per_100m": 15.42,
+     "agents_without_collision": 0,
+     "saccades_per_s": 0.221,
+     "saccade_left_fraction": 0.396,
+     "median_min_clearance_m": 0.941,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.21
+    },
+    "reflex": {
+     "collisions_per_100m": 0.42,
+     "agents_without_collision": 15,
+     "saccades_per_s": 3.019,
+     "saccade_left_fraction": 0.522,
+     "median_min_clearance_m": 1.543,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 2.965
+    },
+    "straight": {
+     "collisions_per_100m": 12.92,
+     "agents_without_collision": 1,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.893,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "blindL": {
+    "brain_sacc": {
+     "collisions_per_100m": 3.33,
+     "agents_without_collision": 9,
+     "saccades_per_s": 0.123,
+     "saccade_left_fraction": 1.0,
+     "median_min_clearance_m": 0.802,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.118
+    },
+    "yoked_brain_sacc": {
+     "collisions_per_100m": 19.17,
+     "agents_without_collision": 1,
+     "saccades_per_s": 0.123,
+     "saccade_left_fraction": 1.0,
+     "median_min_clearance_m": 0.939,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.118
+    },
+    "reflex": {
+     "collisions_per_100m": 0.42,
+     "agents_without_collision": 15,
+     "saccades_per_s": 0.121,
+     "saccade_left_fraction": 1.0,
+     "median_min_clearance_m": 0.94,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.227
+    },
+    "straight": {
+     "collisions_per_100m": 12.92,
+     "agents_without_collision": 1,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.893,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "blindR": {
+    "brain_sacc": {
+     "collisions_per_100m": 3.75,
+     "agents_without_collision": 10,
+     "saccades_per_s": 0.106,
+     "saccade_left_fraction": 0.0,
+     "median_min_clearance_m": 0.893,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.102
+    },
+    "yoked_brain_sacc": {
+     "collisions_per_100m": 10.83,
+     "agents_without_collision": 2,
+     "saccades_per_s": 0.106,
+     "saccade_left_fraction": 0.0,
+     "median_min_clearance_m": 0.891,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.102
+    },
+    "reflex": {
+     "collisions_per_100m": 2.92,
+     "agents_without_collision": 11,
+     "saccades_per_s": 0.11,
+     "saccade_left_fraction": 0.0,
+     "median_min_clearance_m": 0.897,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.214
+    },
+    "straight": {
+     "collisions_per_100m": 12.92,
+     "agents_without_collision": 1,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.893,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "delay27": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.42,
+     "agents_without_collision": 15,
+     "saccades_per_s": 0.121,
+     "saccade_left_fraction": 0.448,
+     "median_min_clearance_m": 0.916,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.116
+    },
+    "yoked_brain_sacc": {
+     "collisions_per_100m": 14.58,
+     "agents_without_collision": 1,
+     "saccades_per_s": 0.121,
+     "saccade_left_fraction": 0.448,
+     "median_min_clearance_m": 0.922,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.116
+    },
+    "reflex": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 16,
+     "saccades_per_s": 0.146,
+     "saccade_left_fraction": 0.6,
+     "median_min_clearance_m": 0.899,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.181
+    },
+    "straight": {
+     "collisions_per_100m": 12.92,
+     "agents_without_collision": 1,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.893,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "delay54": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.42,
+     "agents_without_collision": 15,
+     "saccades_per_s": 0.123,
+     "saccade_left_fraction": 0.424,
+     "median_min_clearance_m": 0.942,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.118
+    },
+    "yoked_brain_sacc": {
+     "collisions_per_100m": 14.58,
+     "agents_without_collision": 1,
+     "saccades_per_s": 0.123,
+     "saccade_left_fraction": 0.424,
+     "median_min_clearance_m": 0.869,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.118
+    },
+    "reflex": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 16,
+     "saccades_per_s": 0.127,
+     "saccade_left_fraction": 0.557,
+     "median_min_clearance_m": 0.903,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.162
+    },
+    "straight": {
+     "collisions_per_100m": 12.92,
+     "agents_without_collision": 1,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.893,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "delay90": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.42,
+     "agents_without_collision": 15,
+     "saccades_per_s": 0.127,
+     "saccade_left_fraction": 0.377,
+     "median_min_clearance_m": 0.925,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.122
+    },
+    "yoked_brain_sacc": {
+     "collisions_per_100m": 17.5,
+     "agents_without_collision": 0,
+     "saccades_per_s": 0.127,
+     "saccade_left_fraction": 0.377,
+     "median_min_clearance_m": 0.986,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.122
+    },
+    "reflex": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 16,
+     "saccades_per_s": 0.125,
+     "saccade_left_fraction": 0.617,
+     "median_min_clearance_m": 0.898,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.161
+    },
+    "straight": {
+     "collisions_per_100m": 12.92,
+     "agents_without_collision": 1,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.893,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "gust0.6": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 16,
+     "saccades_per_s": 0.156,
+     "saccade_left_fraction": 0.453,
+     "median_min_clearance_m": 0.76,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.15
+    },
+    "yoked_brain_sacc": {
+     "collisions_per_100m": 10.83,
+     "agents_without_collision": 4,
+     "saccades_per_s": 0.156,
+     "saccade_left_fraction": 0.453,
+     "median_min_clearance_m": 0.977,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.15
+    },
+    "reflex": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 16,
+     "saccades_per_s": 0.146,
+     "saccade_left_fraction": 0.571,
+     "median_min_clearance_m": 0.888,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.186
+    },
+    "straight": {
+     "collisions_per_100m": 12.5,
+     "agents_without_collision": 2,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.909,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "gust1.0": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 16,
+     "saccades_per_s": 0.171,
+     "saccade_left_fraction": 0.451,
+     "median_min_clearance_m": 0.969,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.164
+    },
+    "yoked_brain_sacc": {
+     "collisions_per_100m": 11.25,
+     "agents_without_collision": 3,
+     "saccades_per_s": 0.171,
+     "saccade_left_fraction": 0.451,
+     "median_min_clearance_m": 1.01,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.164
+    },
+    "reflex": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 16,
+     "saccades_per_s": 0.119,
+     "saccade_left_fraction": 0.491,
+     "median_min_clearance_m": 1.08,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.154
+    },
+    "straight": {
+     "collisions_per_100m": 11.25,
+     "agents_without_collision": 4,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.981,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "lag50": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.42,
+     "agents_without_collision": 15,
+     "saccades_per_s": 0.14,
+     "saccade_left_fraction": 0.433,
+     "median_min_clearance_m": 0.896,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.134
+    },
+    "yoked_brain_sacc": {
+     "collisions_per_100m": 13.75,
+     "agents_without_collision": 1,
+     "saccades_per_s": 0.14,
+     "saccade_left_fraction": 0.433,
+     "median_min_clearance_m": 0.844,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.134
+    },
+    "reflex": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 16,
+     "saccades_per_s": 0.133,
+     "saccade_left_fraction": 0.594,
+     "median_min_clearance_m": 0.902,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.169
+    },
+    "straight": {
+     "collisions_per_100m": 12.92,
+     "agents_without_collision": 1,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.893,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "lag100": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.42,
+     "agents_without_collision": 15,
+     "saccades_per_s": 0.138,
+     "saccade_left_fraction": 0.53,
+     "median_min_clearance_m": 0.883,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.132
+    },
+    "yoked_brain_sacc": {
+     "collisions_per_100m": 13.33,
+     "agents_without_collision": 2,
+     "saccades_per_s": 0.138,
+     "saccade_left_fraction": 0.53,
+     "median_min_clearance_m": 0.898,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.132
+    },
+    "reflex": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 16,
+     "saccades_per_s": 0.142,
+     "saccade_left_fraction": 0.618,
+     "median_min_clearance_m": 0.901,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.177
+    },
+    "straight": {
+     "collisions_per_100m": 12.92,
+     "agents_without_collision": 1,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.893,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   },
+   "lag150": {
+    "brain_sacc": {
+     "collisions_per_100m": 0.42,
+     "agents_without_collision": 15,
+     "saccades_per_s": 0.131,
+     "saccade_left_fraction": 0.397,
+     "median_min_clearance_m": 0.927,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.126
+    },
+    "yoked_brain_sacc": {
+     "collisions_per_100m": 11.67,
+     "agents_without_collision": 1,
+     "saccades_per_s": 0.131,
+     "saccade_left_fraction": 0.397,
+     "median_min_clearance_m": 0.918,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.126
+    },
+    "reflex": {
+     "collisions_per_100m": 0.0,
+     "agents_without_collision": 16,
+     "saccades_per_s": 0.14,
+     "saccade_left_fraction": 0.597,
+     "median_min_clearance_m": 0.951,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.174
+    },
+    "straight": {
+     "collisions_per_100m": 12.92,
+     "agents_without_collision": 1,
+     "saccades_per_s": 0.0,
+     "saccade_left_fraction": null,
+     "median_min_clearance_m": 0.893,
+     "silenced_neurons": 0,
+     "mean_abs_cmd": 0.0
+    }
+   }
+  },
+  "paired": {
+   "brain_sacc@base_minus_yoked_brain_sacc@base": {
+    "mean_diff_collisions_per_agent": -2.125,
+    "ci95": [
+     -2.625,
+     -1.625
+    ],
+    "agents_better": 15,
+    "agents_worse": 0
+   },
+   "brain_sacc@base_minus_reflex@base": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@noise0.05_minus_yoked_brain_sacc@noise0.05": {
+    "mean_diff_collisions_per_agent": -2.0,
+    "ci95": [
+     -2.562,
+     -1.438
+    ],
+    "agents_better": 15,
+    "agents_worse": 0
+   },
+   "brain_sacc@noise0.05_minus_reflex@noise0.05": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@noise0.05_minus_brain_sacc@base": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "reflex@noise0.05_minus_reflex@base": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@noise0.1_minus_yoked_brain_sacc@noise0.1": {
+    "mean_diff_collisions_per_agent": -2.062,
+    "ci95": [
+     -2.562,
+     -1.562
+    ],
+    "agents_better": 15,
+    "agents_worse": 0
+   },
+   "brain_sacc@noise0.1_minus_reflex@noise0.1": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@noise0.1_minus_brain_sacc@base": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "reflex@noise0.1_minus_reflex@base": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@noise0.2_minus_yoked_brain_sacc@noise0.2": {
+    "mean_diff_collisions_per_agent": -2.312,
+    "ci95": [
+     -2.75,
+     -1.875
+    ],
+    "agents_better": 16,
+    "agents_worse": 0
+   },
+   "brain_sacc@noise0.2_minus_reflex@noise0.2": {
+    "mean_diff_collisions_per_agent": -0.062,
+    "ci95": [
+     -0.188,
+     0.0
+    ],
+    "agents_better": 1,
+    "agents_worse": 0
+   },
+   "brain_sacc@noise0.2_minus_brain_sacc@base": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "reflex@noise0.2_minus_reflex@base": {
+    "mean_diff_collisions_per_agent": 0.062,
+    "ci95": [
+     0.0,
+     0.188
+    ],
+    "agents_better": 0,
+    "agents_worse": 1
+   },
+   "brain_sacc@blindL_minus_yoked_brain_sacc@blindL": {
+    "mean_diff_collisions_per_agent": -2.375,
+    "ci95": [
+     -3.062,
+     -1.625
+    ],
+    "agents_better": 15,
+    "agents_worse": 1
+   },
+   "brain_sacc@blindL_minus_reflex@blindL": {
+    "mean_diff_collisions_per_agent": 0.438,
+    "ci95": [
+     0.125,
+     0.75
+    ],
+    "agents_better": 1,
+    "agents_worse": 7
+   },
+   "brain_sacc@blindL_minus_brain_sacc@base": {
+    "mean_diff_collisions_per_agent": 0.5,
+    "ci95": [
+     0.188,
+     0.812
+    ],
+    "agents_better": 0,
+    "agents_worse": 7
+   },
+   "reflex@blindL_minus_reflex@base": {
+    "mean_diff_collisions_per_agent": 0.062,
+    "ci95": [
+     0.0,
+     0.188
+    ],
+    "agents_better": 0,
+    "agents_worse": 1
+   },
+   "brain_sacc@blindR_minus_yoked_brain_sacc@blindR": {
+    "mean_diff_collisions_per_agent": -1.062,
+    "ci95": [
+     -1.562,
+     -0.562
+    ],
+    "agents_better": 11,
+    "agents_worse": 1
+   },
+   "brain_sacc@blindR_minus_reflex@blindR": {
+    "mean_diff_collisions_per_agent": 0.125,
+    "ci95": [
+     -0.188,
+     0.438
+    ],
+    "agents_better": 2,
+    "agents_worse": 4
+   },
+   "brain_sacc@blindR_minus_brain_sacc@base": {
+    "mean_diff_collisions_per_agent": 0.562,
+    "ci95": [
+     0.188,
+     0.938
+    ],
+    "agents_better": 0,
+    "agents_worse": 6
+   },
+   "reflex@blindR_minus_reflex@base": {
+    "mean_diff_collisions_per_agent": 0.438,
+    "ci95": [
+     0.125,
+     0.812
+    ],
+    "agents_better": 0,
+    "agents_worse": 5
+   },
+   "brain_sacc@delay27_minus_yoked_brain_sacc@delay27": {
+    "mean_diff_collisions_per_agent": -2.125,
+    "ci95": [
+     -2.75,
+     -1.438
+    ],
+    "agents_better": 14,
+    "agents_worse": 0
+   },
+   "brain_sacc@delay27_minus_reflex@delay27": {
+    "mean_diff_collisions_per_agent": 0.062,
+    "ci95": [
+     0.0,
+     0.188
+    ],
+    "agents_better": 0,
+    "agents_worse": 1
+   },
+   "brain_sacc@delay27_minus_brain_sacc@base": {
+    "mean_diff_collisions_per_agent": 0.062,
+    "ci95": [
+     0.0,
+     0.188
+    ],
+    "agents_better": 0,
+    "agents_worse": 1
+   },
+   "reflex@delay27_minus_reflex@base": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@delay54_minus_yoked_brain_sacc@delay54": {
+    "mean_diff_collisions_per_agent": -2.125,
+    "ci95": [
+     -2.625,
+     -1.625
+    ],
+    "agents_better": 15,
+    "agents_worse": 0
+   },
+   "brain_sacc@delay54_minus_reflex@delay54": {
+    "mean_diff_collisions_per_agent": 0.062,
+    "ci95": [
+     0.0,
+     0.188
+    ],
+    "agents_better": 0,
+    "agents_worse": 1
+   },
+   "brain_sacc@delay54_minus_brain_sacc@base": {
+    "mean_diff_collisions_per_agent": 0.062,
+    "ci95": [
+     0.0,
+     0.188
+    ],
+    "agents_better": 0,
+    "agents_worse": 1
+   },
+   "reflex@delay54_minus_reflex@base": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@delay90_minus_yoked_brain_sacc@delay90": {
+    "mean_diff_collisions_per_agent": -2.562,
+    "ci95": [
+     -2.938,
+     -2.188
+    ],
+    "agents_better": 16,
+    "agents_worse": 0
+   },
+   "brain_sacc@delay90_minus_reflex@delay90": {
+    "mean_diff_collisions_per_agent": 0.062,
+    "ci95": [
+     0.0,
+     0.188
+    ],
+    "agents_better": 0,
+    "agents_worse": 1
+   },
+   "brain_sacc@delay90_minus_brain_sacc@base": {
+    "mean_diff_collisions_per_agent": 0.062,
+    "ci95": [
+     0.0,
+     0.188
+    ],
+    "agents_better": 0,
+    "agents_worse": 1
+   },
+   "reflex@delay90_minus_reflex@base": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@gust0.6_minus_yoked_brain_sacc@gust0.6": {
+    "mean_diff_collisions_per_agent": -1.625,
+    "ci95": [
+     -2.125,
+     -1.125
+    ],
+    "agents_better": 12,
+    "agents_worse": 0
+   },
+   "brain_sacc@gust0.6_minus_reflex@gust0.6": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@gust0.6_minus_brain_sacc@base": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "reflex@gust0.6_minus_reflex@base": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@gust1.0_minus_yoked_brain_sacc@gust1.0": {
+    "mean_diff_collisions_per_agent": -1.688,
+    "ci95": [
+     -2.312,
+     -1.125
+    ],
+    "agents_better": 13,
+    "agents_worse": 0
+   },
+   "brain_sacc@gust1.0_minus_reflex@gust1.0": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@gust1.0_minus_brain_sacc@base": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "reflex@gust1.0_minus_reflex@base": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@lag50_minus_yoked_brain_sacc@lag50": {
+    "mean_diff_collisions_per_agent": -2.0,
+    "ci95": [
+     -2.625,
+     -1.375
+    ],
+    "agents_better": 15,
+    "agents_worse": 1
+   },
+   "brain_sacc@lag50_minus_reflex@lag50": {
+    "mean_diff_collisions_per_agent": 0.062,
+    "ci95": [
+     0.0,
+     0.188
+    ],
+    "agents_better": 0,
+    "agents_worse": 1
+   },
+   "brain_sacc@lag50_minus_brain_sacc@base": {
+    "mean_diff_collisions_per_agent": 0.062,
+    "ci95": [
+     0.0,
+     0.188
+    ],
+    "agents_better": 0,
+    "agents_worse": 1
+   },
+   "reflex@lag50_minus_reflex@base": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@lag100_minus_yoked_brain_sacc@lag100": {
+    "mean_diff_collisions_per_agent": -1.938,
+    "ci95": [
+     -2.5,
+     -1.375
+    ],
+    "agents_better": 14,
+    "agents_worse": 0
+   },
+   "brain_sacc@lag100_minus_reflex@lag100": {
+    "mean_diff_collisions_per_agent": 0.062,
+    "ci95": [
+     0.0,
+     0.188
+    ],
+    "agents_better": 0,
+    "agents_worse": 1
+   },
+   "brain_sacc@lag100_minus_brain_sacc@base": {
+    "mean_diff_collisions_per_agent": 0.062,
+    "ci95": [
+     0.0,
+     0.188
+    ],
+    "agents_better": 0,
+    "agents_worse": 1
+   },
+   "reflex@lag100_minus_reflex@base": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   },
+   "brain_sacc@lag150_minus_yoked_brain_sacc@lag150": {
+    "mean_diff_collisions_per_agent": -1.688,
+    "ci95": [
+     -2.125,
+     -1.25
+    ],
+    "agents_better": 15,
+    "agents_worse": 0
+   },
+   "brain_sacc@lag150_minus_reflex@lag150": {
+    "mean_diff_collisions_per_agent": 0.062,
+    "ci95": [
+     0.0,
+     0.188
+    ],
+    "agents_better": 0,
+    "agents_worse": 1
+   },
+   "brain_sacc@lag150_minus_brain_sacc@base": {
+    "mean_diff_collisions_per_agent": 0.062,
+    "ci95": [
+     0.0,
+     0.188
+    ],
+    "agents_better": 0,
+    "agents_worse": 1
+   },
+   "reflex@lag150_minus_reflex@base": {
+    "mean_diff_collisions_per_agent": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "agents_better": 0,
+    "agents_worse": 0
+   }
+  }
+ }
+}

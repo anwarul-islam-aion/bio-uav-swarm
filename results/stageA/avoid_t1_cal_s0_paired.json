@@ -1,0 +1,38 @@
+{
+ "brain_sacc_minus_brain_sacc_null": {
+  "mean_diff_collisions_per_agent": -1.688,
+  "ci95": [
+   -2.375,
+   -1.062
+  ],
+  "agents_better": 13,
+  "agents_worse": 0
+ },
+ "brain_sacc_minus_yoked_brain_sacc": {
+  "mean_diff_collisions_per_agent": -1.375,
+  "ci95": [
+   -2.062,
+   -0.75
+  ],
+  "agents_better": 10,
+  "agents_worse": 0
+ },
+ "brain_sacc_minus_rand_sacc": {
+  "mean_diff_collisions_per_agent": -1.25,
+  "ci95": [
+   -1.875,
+   -0.688
+  ],
+  "agents_better": 11,
+  "agents_worse": 0
+ },
+ "brain_sacc_minus_straight": {
+  "mean_diff_collisions_per_agent": -1.688,
+  "ci95": [
+   -2.438,
+   -1.062
+  ],
+  "agents_better": 13,
+  "agents_worse": 0
+ }
+}

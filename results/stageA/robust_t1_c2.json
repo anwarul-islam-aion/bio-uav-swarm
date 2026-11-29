@@ -1,0 +1,410 @@
+{
+ "suite": "robust",
+ "args": {
+  "suite": "robust",
+  "agents": 16,
+  "blocks": 2,
+  "T": 30.0,
+  "posts": 100,
+  "gust": 0.3,
+  "seed": 0,
+  "loom_gain": 0.1,
+  "side_gain": "0.7925,1",
+  "reflex_thr": 0.3,
+  "ctrls": "brain_sacc,yoked_brain_sacc,reflex,straight",
+  "only": "blindL,blindR",
+  "tag": "t1_c2"
+ },
+ "rows": [
+  {
+   "condition": "blindL",
+   "spec": {
+    "blind": "L"
+   },
+   "controller": "brain_sacc",
+   "agents": 16,
+   "T_s": 30.0,
+   "posts": 100,
+   "seed": 0,
+   "loom_gain": 0.1,
+   "side_gain": {
+    "L": 0.7925,
+    "R": 1.0
+   },
+   "reflex_thr": 0.3,
+   "silenced_neurons": 0,
+   "collisions_per_agent": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "collisions_per_100m": 3.33,
+   "agents_without_collision": 9,
+   "saccades_per_s": 0.123,
+   "saccade_left_fraction": 1.0,
+   "mean_abs_yaw_rate": 0.348,
+   "mean_abs_cmd": 0.118,
+   "median_min_clearance_m": 0.802,
+   "wall_s": 1065.2
+  },
+  {
+   "condition": "blindR",
+   "spec": {
+    "blind": "R"
+   },
+   "controller": "brain_sacc",
+   "agents": 16,
+   "T_s": 30.0,
+   "posts": 100,
+   "seed": 0,
+   "loom_gain": 0.1,
+   "side_gain": {
+    "L": 0.7925,
+    "R": 1.0
+   },
+   "reflex_thr": 0.3,
+   "silenced_neurons": 0,
+   "collisions_per_agent": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0,
+    1,
+    2,
+    0,
+    0,
+    0,
+    2,
+    0,
+    1
+   ],
+   "collisions_per_100m": 3.75,
+   "agents_without_collision": 10,
+   "saccades_per_s": 0.106,
+   "saccade_left_fraction": 0.0,
+   "mean_abs_yaw_rate": 0.333,
+   "mean_abs_cmd": 0.102,
+   "median_min_clearance_m": 0.893,
+   "wall_s": 1065.2
+  },
+  {
+   "condition": "blindL",
+   "spec": {
+    "blind": "L"
+   },
+   "controller": "yoked_brain_sacc",
+   "agents": 16,
+   "T_s": 30.0,
+   "posts": 100,
+   "seed": 0,
+   "loom_gain": 0.1,
+   "side_gain": {
+    "L": 0.7925,
+    "R": 1.0
+   },
+   "reflex_thr": 0.3,
+   "silenced_neurons": 0,
+   "collisions_per_agent": [
+    4,
+    2,
+    5,
+    3,
+    5,
+    2,
+    4,
+    3,
+    3,
+    1,
+    3,
+    2,
+    3,
+    4,
+    0,
+    2
+   ],
+   "collisions_per_100m": 19.17,
+   "agents_without_collision": 1,
+   "saccades_per_s": 0.123,
+   "saccade_left_fraction": 1.0,
+   "mean_abs_yaw_rate": 0.35,
+   "mean_abs_cmd": 0.118,
+   "median_min_clearance_m": 0.939,
+   "wall_s": 2.3
+  },
+  {
+   "condition": "blindR",
+   "spec": {
+    "blind": "R"
+   },
+   "controller": "yoked_brain_sacc",
+   "agents": 16,
+   "T_s": 30.0,
+   "posts": 100,
+   "seed": 0,
+   "loom_gain": 0.1,
+   "side_gain": {
+    "L": 0.7925,
+    "R": 1.0
+   },
+   "reflex_thr": 0.3,
+   "silenced_neurons": 0,
+   "collisions_per_agent": [
+    2,
+    2,
+    1,
+    1,
+    0,
+    1,
+    3,
+    1,
+    0,
+    3,
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "collisions_per_100m": 10.83,
+   "agents_without_collision": 2,
+   "saccades_per_s": 0.106,
+   "saccade_left_fraction": 0.0,
+   "mean_abs_yaw_rate": 0.333,
+   "mean_abs_cmd": 0.102,
+   "median_min_clearance_m": 0.891,
+   "wall_s": 2.3
+  },
+  {
+   "condition": "blindL",
+   "spec": {
+    "blind": "L"
+   },
+   "controller": "reflex",
+   "agents": 16,
+   "T_s": 30.0,
+   "posts": 100,
+   "seed": 0,
+   "loom_gain": 0.1,
+   "side_gain": {
+    "L": 0.7925,
+    "R": 1.0
+   },
+   "reflex_thr": 0.3,
+   "silenced_neurons": 0,
+   "collisions_per_agent": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "collisions_per_100m": 0.42,
+   "agents_without_collision": 15,
+   "saccades_per_s": 0.121,
+   "saccade_left_fraction": 1.0,
+   "mean_abs_yaw_rate": 0.363,
+   "mean_abs_cmd": 0.227,
+   "median_min_clearance_m": 0.94,
+   "wall_s": 2.1
+  },
+  {
+   "condition": "blindR",
+   "spec": {
+    "blind": "R"
+   },
+   "controller": "reflex",
+   "agents": 16,
+   "T_s": 30.0,
+   "posts": 100,
+   "seed": 0,
+   "loom_gain": 0.1,
+   "side_gain": {
+    "L": 0.7925,
+    "R": 1.0
+   },
+   "reflex_thr": 0.3,
+   "silenced_neurons": 0,
+   "collisions_per_agent": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "collisions_per_100m": 2.92,
+   "agents_without_collision": 11,
+   "saccades_per_s": 0.11,
+   "saccade_left_fraction": 0.0,
+   "mean_abs_yaw_rate": 0.36,
+   "mean_abs_cmd": 0.214,
+   "median_min_clearance_m": 0.897,
+   "wall_s": 2.1
+  },
+  {
+   "condition": "blindL",
+   "spec": {
+    "blind": "L"
+   },
+   "controller": "straight",
+   "agents": 16,
+   "T_s": 30.0,
+   "posts": 100,
+   "seed": 0,
+   "loom_gain": 0.1,
+   "side_gain": {
+    "L": 0.7925,
+    "R": 1.0
+   },
+   "reflex_thr": 0.3,
+   "silenced_neurons": 0,
+   "collisions_per_agent": [
+    2,
+    1,
+    2,
+    1,
+    2,
+    2,
+    2,
+    1,
+    4,
+    3,
+    3,
+    2,
+    0,
+    1,
+    2,
+    3
+   ],
+   "collisions_per_100m": 12.92,
+   "agents_without_collision": 1,
+   "saccades_per_s": 0.0,
+   "saccade_left_fraction": null,
+   "mean_abs_yaw_rate": 0.236,
+   "mean_abs_cmd": 0.0,
+   "median_min_clearance_m": 0.893,
+   "wall_s": 2.2
+  },
+  {
+   "condition": "blindR",
+   "spec": {
+    "blind": "R"
+   },
+   "controller": "straight",
+   "agents": 16,
+   "T_s": 30.0,
+   "posts": 100,
+   "seed": 0,
+   "loom_gain": 0.1,
+   "side_gain": {
+    "L": 0.7925,
+    "R": 1.0
+   },
+   "reflex_thr": 0.3,
+   "silenced_neurons": 0,
+   "collisions_per_agent": [
+    2,
+    1,
+    2,
+    1,
+    2,
+    2,
+    2,
+    1,
+    4,
+    3,
+    3,
+    2,
+    0,
+    1,
+    2,
+    3
+   ],
+   "collisions_per_100m": 12.92,
+   "agents_without_collision": 1,
+   "saccades_per_s": 0.0,
+   "saccade_left_fraction": null,
+   "mean_abs_yaw_rate": 0.236,
+   "mean_abs_cmd": 0.0,
+   "median_min_clearance_m": 0.893,
+   "wall_s": 2.2
+  }
+ ],
+ "paired": {
+  "brain_sacc@blindL_minus_yoked_brain_sacc@blindL": {
+   "mean_diff_collisions_per_agent": -2.375,
+   "ci95": [
+    -3.062,
+    -1.688
+   ],
+   "agents_better": 15,
+   "agents_worse": 1
+  },
+  "brain_sacc@blindL_minus_reflex@blindL": {
+   "mean_diff_collisions_per_agent": 0.438,
+   "ci95": [
+    0.125,
+    0.812
+   ],
+   "agents_better": 1,
+   "agents_worse": 7
+  },
+  "brain_sacc@blindR_minus_yoked_brain_sacc@blindR": {
+   "mean_diff_collisions_per_agent": -1.062,
+   "ci95": [
+    -1.562,
+    -0.562
+   ],
+   "agents_better": 11,
+   "agents_worse": 1
+  },
+  "brain_sacc@blindR_minus_reflex@blindR": {
+   "mean_diff_collisions_per_agent": 0.125,
+   "ci95": [
+    -0.188,
+    0.438
+   ],
+   "agents_better": 2,
+   "agents_worse": 4
+  }
+ }
+}

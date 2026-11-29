@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use CONFLY, please cite it as below."
+title: "CONFLY: Connectome-driven Fleet Flight"
+type: software
+authors:
+  - given-names: Md Anwarul Islam
+    family-names: Aion
+  - given-names: Md Samin
+    family-names: Rahman
+  - given-names: Z M Tanvir Yeasir
+    family-names: Ankon
+repository-code: "https://github.com/anwarul-islam-aion/bio-uav-swarm"
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-29"
+keywords:
+  - connectome
+  - spiking neural network
+  - Drosophila
+  - UAV swarm
+  - neuromorphic control
+  - Gazebo
+  - ROS 2

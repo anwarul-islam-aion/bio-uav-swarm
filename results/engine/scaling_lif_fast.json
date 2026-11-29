@@ -1,0 +1,22 @@
+{
+ "impl": "lif_fast",
+ "n_driven": 357,
+ "B1": {
+  "ms_per_step": 0.538,
+  "realtime_x_per_trial": 0.1857,
+  "spikes_per_step_per_trial": 14.6,
+  "fallback_blocks": 0
+ },
+ "B8": {
+  "ms_per_step": 0.944,
+  "realtime_x_per_trial": 0.1059,
+  "spikes_per_step_per_trial": 14.6,
+  "fallback_blocks": 0
+ },
+ "B32": {
+  "ms_per_step": 3.509,
+  "realtime_x_per_trial": 0.0285,
+  "spikes_per_step_per_trial": 14.5,
+  "fallback_blocks": 0
+ }
+}

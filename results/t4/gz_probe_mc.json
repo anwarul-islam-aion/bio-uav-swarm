@@ -1,0 +1,92 @@
+{
+ "world_dir": "sim3d/worlds/forest_s0_n1",
+ "drone": "d0",
+ "clock_seen": true,
+ "timing": {
+  "ticks": 100,
+  "all_fresh_frac": 1.0,
+  "missing_after_warmup": {
+   "/d0/depth_l": 0,
+   "/d0/depth_r": 0,
+   "/d0/imu": 0,
+   "/d0/odometry": 0
+  },
+  "wall_per_tick_ms_median": 12.033878999773151,
+  "sim_time": 0.901,
+  "clock_topic": 0.901
+ },
+ "frames_seen": {
+  "/d0/depth_l": true,
+  "/d0/depth_r": true,
+  "/d0/imu": true,
+  "/d0/odometry": true
+ },
+ "odom_start": [
+  -4.1974298904743123e-19,
+  -3.0798406840063693e-18,
+  1.4065357946706918
+ ],
+ "depth": {
+  "l": {
+   "pixel_format": 13,
+   "shape": [
+    48,
+    64
+   ],
+   "finite_frac": 0.5234375,
+   "columns_on_trees": 16,
+   "median_meas_over_planar": 1.0001235032877736,
+   "median_meas_over_range": 0.9211997274055566,
+   "min_depth": 1.9154176712036133
+  },
+  "r": {
+   "pixel_format": 13,
+   "shape": [
+    48,
+    64
+   ],
+   "finite_frac": 0.5797526041666666,
+   "columns_on_trees": 21,
+   "median_meas_over_planar": 1.0001745202944037,
+   "median_meas_over_range": 0.9316889536554196,
+   "min_depth": 1.9154181480407715
+  }
+ },
+ "seg": {},
+ "multicopter": {
+  "hover_z_mean": 1.482934320170508,
+  "hover_z_sd": 0.020262576670103276,
+  "hover_xy_drift_m": 1.5171010976767806e-16,
+  "forward_speed": 0.45693246012270355,
+  "forward_z_range": 0.01796135172018065,
+  "saccade_cmd_rad_s": 6.283185307179586,
+  "saccade_peak_rate": 0.6673193044475368,
+  "saccade_turn_deg_by_end_of_cmd": 4.218597581441234,
+  "saccade_turn_deg_total": 10.726096653451872,
+  "saccade_cmd_turn_deg": 54.0,
+  "min_depth_seen_m": 1.7083215713500977,
+  "rate_trace": [
+   0.0,
+   0.2,
+   0.41,
+   0.5,
+   0.57,
+   0.62,
+   0.67,
+   0.28,
+   0.21,
+   0.19,
+   0.18,
+   0.17,
+   0.17,
+   0.16,
+   0.15,
+   0.15,
+   0.14,
+   0.14,
+   0.13,
+   0.12,
+   0.12
+  ]
+ }
+}

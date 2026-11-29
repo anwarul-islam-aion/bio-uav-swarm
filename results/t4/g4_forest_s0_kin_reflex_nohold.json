@@ -1,0 +1,50 @@
+{
+ "args": {
+  "world_dir": "sim3d/worlds/forest_s0_kin",
+  "tag": "forest_s0_kin_reflex",
+  "server": "172.25.112.1:5555",
+  "T": 120.0,
+  "speed": 0.5,
+  "k_z": 1.0,
+  "yaw_max": 6.283185307179586,
+  "loom_gain_cam": 0.586,
+  "base": 3,
+  "settle": 1.0,
+  "stepper": "gzpy",
+  "depth_is_range": false,
+  "wait_timeout": 10.0,
+  "grace": 0.3,
+  "max_stale": 50
+ },
+ "world": "sim3d/worlds/forest_s0_kin",
+ "server_init": {
+  "ok": true,
+  "kind": "reflex",
+  "rule": null,
+  "loom_gain": 1.0,
+  "side_gain": {
+   "L": 0.7925,
+   "R": 1.0
+  }
+ },
+ "server_close": {
+  "ok": true,
+  "ticks": 8400,
+  "sim_s": 75.6,
+  "wall_s": 342.0,
+  "saccades_per_drone": [
+   9,
+   8,
+   6,
+   5,
+   6
+  ],
+  "saccades_per_s": 0.09,
+  "left_fraction": 0.559
+ },
+ "ticks": 8400,
+ "stale_ticks": 173,
+ "aborted": true,
+ "all_reached_goal": false,
+ "wall_s": 328.1
+}

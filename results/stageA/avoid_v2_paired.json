@@ -1,0 +1,56 @@
+{
+ "brain_sacc_minus_brain_sacc_null": {
+  "mean_diff_collisions_per_agent": -1.688,
+  "ci95": [
+   -2.375,
+   -1.062
+  ],
+  "agents_better": 13,
+  "agents_worse": 0
+ },
+ "brain_sacc_minus_yoked_brain_sacc": {
+  "mean_diff_collisions_per_agent": -1.375,
+  "ci95": [
+   -1.812,
+   -0.938
+  ],
+  "agents_better": 13,
+  "agents_worse": 0
+ },
+ "brain_sacc_minus_rand_sacc": {
+  "mean_diff_collisions_per_agent": -1.812,
+  "ci95": [
+   -2.562,
+   -1.062
+  ],
+  "agents_better": 11,
+  "agents_worse": 0
+ },
+ "brain_full_minus_brain_full_null": {
+  "mean_diff_collisions_per_agent": -1.688,
+  "ci95": [
+   -2.438,
+   -1.062
+  ],
+  "agents_better": 13,
+  "agents_worse": 0
+ },
+ "brain_full_minus_yoked_brain_full": {
+  "mean_diff_collisions_per_agent": -1.25,
+  "ci95": [
+   -1.688,
+   -0.812
+  ],
+  "agents_better": 12,
+  "agents_worse": 0
+ },
+ "brain_sacc_minus_straight": {
+  "mean_diff_collisions_per_agent": -1.688,
+  "ci95": [
+   -2.438,
+   -1.062
+  ],
+  "agents_better": 13,
+  "agents_worse": 0
+ }
+}

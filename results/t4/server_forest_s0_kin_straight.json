@@ -1,0 +1,61 @@
+{
+ "args": {
+  "host": "0.0.0.0",
+  "port": 5555,
+  "kind": "straight",
+  "loom_gain": 1.0,
+  "side_gain": "0.7925,1",
+  "reflex_thr": 0.3,
+  "r_sep": 0.3,
+  "rule": "auto",
+  "r3": false,
+  "bl_m": 0.4,
+  "v_fly": 3.91,
+  "speed": 0.5,
+  "rand_rate": 1.0,
+  "heading_hold": 1.0,
+  "hold_slots": "0,1,-1,1,-1",
+  "hold_spacing": 1.5,
+  "yoke_from": "",
+  "seed": 0,
+  "tag": "forest_s0_kin_straight"
+ },
+ "ok": true,
+ "ticks": 11039,
+ "sim_s": 99.351,
+ "wall_s": 368.6,
+ "saccades_per_drone": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "saccades_per_s": 0.0,
+ "left_fraction": null,
+ "formation_hold": {
+  "slots": [
+   0,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "spacing": 1.5,
+  "anchor_in_view_frac": [
+   0.0,
+   0.885,
+   0.883,
+   0.886,
+   0.87
+  ],
+  "slot_error_median_m": [
+   null,
+   0.002,
+   0.002,
+   0.018,
+   0.018
+  ]
+ },
+ "rule": null
+}

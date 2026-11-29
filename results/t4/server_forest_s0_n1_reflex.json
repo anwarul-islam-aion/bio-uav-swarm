@@ -1,0 +1,31 @@
+{
+ "args": {
+  "host": "0.0.0.0",
+  "port": 5555,
+  "kind": "reflex",
+  "loom_gain": 1.0,
+  "side_gain": "0.7925,1",
+  "reflex_thr": 0.3,
+  "r_sep": 0.3,
+  "rule": "auto",
+  "r3": false,
+  "bl_m": 1.0,
+  "v_fly": 3.91,
+  "speed": 0.5,
+  "rand_rate": 1.0,
+  "heading_hold": 1.0,
+  "yoke_from": "",
+  "seed": 0,
+  "tag": "forest_s0_n1_reflex"
+ },
+ "ok": true,
+ "ticks": 3333,
+ "sim_s": 29.997,
+ "wall_s": 42.1,
+ "saccades_per_drone": [
+  5
+ ],
+ "saccades_per_s": 0.167,
+ "left_fraction": 0.6,
+ "rule": null
+}

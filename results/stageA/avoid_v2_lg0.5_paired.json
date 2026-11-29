@@ -1,0 +1,11 @@
+{
+ "brain_sacc_minus_yoked_brain_sacc": {
+  "mean_diff_collisions_per_agent": -1.5,
+  "ci95": [
+   -2.188,
+   -0.875
+  ],
+  "agents_better": 12,
+  "agents_worse": 0
+ }
+}

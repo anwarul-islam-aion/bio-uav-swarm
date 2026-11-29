@@ -1,0 +1,88 @@
+{
+ "rule": "hold out the control genotype; val = continuity-grouped random 15% of the rest",
+ "clips": {
+  "train": 321,
+  "val": 57,
+  "test_control": 48
+ },
+ "flies_9_vs_10": {
+  "train": [
+   138,
+   183
+  ],
+  "val": [
+   22,
+   35
+  ],
+  "test_control": [
+   38,
+   10
+  ]
+ },
+ "continuity_pairs": [
+  [
+   3,
+   202
+  ],
+  [
+   23,
+   230
+  ],
+  [
+   45,
+   342
+  ],
+  [
+   184,
+   164
+  ],
+  [
+   264,
+   12
+  ],
+  [
+   266,
+   0
+  ],
+  [
+   317,
+   278
+  ]
+ ],
+ "continuity_pair_signature_dist_mm": [
+  0.0495,
+  0.0342,
+  0.0218,
+  0.0431,
+  0.0234,
+  0.0139,
+  0.0394
+ ],
+ "signature_cluster_sweep_negative_evidence": {
+  "0.008": {
+   "groups": 422,
+   "largest": 2,
+   "continuity_pairs_joined": 0
+  },
+  "0.01": {
+   "groups": 411,
+   "largest": 3,
+   "continuity_pairs_joined": 0
+  },
+  "0.012": {
+   "groups": 354,
+   "largest": 11,
+   "continuity_pairs_joined": 0
+  },
+  "0.015": {
+   "groups": 282,
+   "largest": 34,
+   "continuity_pairs_joined": 1
+  },
+  "0.02": {
+   "groups": 157,
+   "largest": 57,
+   "continuity_pairs_joined": 1
+  }
+ }
+}

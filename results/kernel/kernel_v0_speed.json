@@ -1,0 +1,99 @@
+{
+ "outcome": "speed",
+ "min_speed_mm_s": 0.0,
+ "max_turn_rad": null,
+ "samples": {
+  "train": 1822643,
+  "val": 325217,
+  "test_control": 262395
+ },
+ "clips": {
+  "train": 321,
+  "val": 57,
+  "test_control": 48
+ },
+ "horizon_ms": 100.0,
+ "shift_s": 10.0,
+ "bases_bl": [
+  0.75,
+  1.5,
+  2.5,
+  4.0,
+  6.0
+ ],
+ "models": {
+  "own": {
+   "alpha": 100000.0,
+   "val_mse": 124.18918,
+   "val_r2": 0.28127,
+   "test_control_mse": 50.769481,
+   "test_control_r2": 0.16662
+  },
+  "shifted_null": {
+   "alpha": 100000.0,
+   "val_mse": 124.192601,
+   "val_r2": 0.28125,
+   "test_control_mse": 50.775047,
+   "test_control_r2": 0.16653
+  },
+  "kernel": {
+   "alpha": 100000.0,
+   "val_mse": 124.166911,
+   "val_r2": 0.2814,
+   "test_control_mse": 50.806774,
+   "test_control_r2": 0.166
+  }
+ },
+ "E3_val": {
+  "mse_gain_kernel_vs_shifted_null": 0.0256901,
+  "ci95": [
+   -0.0265205,
+   0.0771939
+  ],
+  "relative_gain": 0.00021,
+  "shifted_null_vs_own": -0.0034216,
+  "clips": 57,
+  "samples": 325217
+ },
+ "E3_test_control": {
+  "mse_gain_kernel_vs_shifted_null": -0.0317271,
+  "ci95": [
+   -0.0634401,
+   0.0002519
+  ],
+  "relative_gain": -0.00062,
+  "shifted_null_vs_own": -0.0055659,
+  "clips": 48,
+  "samples": 262395
+ },
+ "kernel_weights_rad_per_unit": {
+  "own": [
+   -0.04771,
+   -5.77731,
+   1.67155,
+   0.06656,
+   0.26197
+  ],
+  "sin_bearing (attraction +)": [
+   0.03509,
+   -0.0509,
+   0.02711,
+   0.04363,
+   -0.0113
+  ],
+  "cos_bearing": [
+   -0.57024,
+   0.00741,
+   0.05839,
+   0.10476,
+   -0.07859
+  ],
+  "sin_rel_heading (alignment +)": [
+   -0.03376,
+   0.0279,
+   -0.00735,
+   -0.00476,
+   0.03449
+  ]
+ }
+}

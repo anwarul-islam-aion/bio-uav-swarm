@@ -1,0 +1,262 @@
+{
+ "runs": [
+  {
+   "tag": "forest_s0_brain_sacc",
+   "kind": "brain_sacc",
+   "world": "forest_s0",
+   "drones": 5,
+   "ticks": 11616,
+   "sim_s": 104.54,
+   "stale_ticks": 31,
+   "per_drone": {
+    "tree_contacts": [
+     7,
+     9,
+     11,
+     8,
+     10
+    ],
+    "drone_contacts": [
+     1,
+     0,
+     1,
+     0,
+     0
+    ],
+    "reached_goal": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "time_to_goal_s": [
+     82.7,
+     88.75,
+     92.79,
+     104.19,
+     104.54
+    ],
+    "path_m": [
+     43.97999954223633,
+     47.959999084472656,
+     68.61000061035156,
+     55.470001220703125,
+     52.36000061035156
+    ],
+    "min_tree_clearance_m": [
+     -0.322,
+     -0.5,
+     -0.428,
+     -0.477,
+     -0.39
+    ],
+    "saccades": [
+     46,
+     61,
+     84,
+     50,
+     57
+    ],
+    "formation_error_median_m": [
+     null,
+     1.162,
+     2.021,
+     2.556,
+     1.467
+    ],
+    "formation_error_p90_m": [
+     null,
+     1.819,
+     5.678,
+     5.917,
+     3.503
+    ]
+   },
+   "tree_contacts_per_100m": 16.77,
+   "drone_contacts_per_100m": 0.75,
+   "drones_clean_and_through": 0,
+   "saccades_per_s": 0.57,
+   "formation_error_median_m": 1.453,
+   "formation_hold": true
+  },
+  {
+   "tag": "forest_s0_reflex",
+   "kind": "reflex",
+   "world": "forest_s0",
+   "drones": 5,
+   "ticks": 13333,
+   "sim_s": 120.0,
+   "stale_ticks": 1080,
+   "per_drone": {
+    "tree_contacts": [
+     9,
+     5,
+     6,
+     8,
+     8
+    ],
+    "drone_contacts": [
+     0,
+     1,
+     0,
+     1,
+     0
+    ],
+    "reached_goal": [
+     true,
+     true,
+     false,
+     false,
+     false
+    ],
+    "time_to_goal_s": [
+     115.07,
+     111.81,
+     NaN,
+     NaN,
+     NaN
+    ],
+    "path_m": [
+     57.220001220703125,
+     50.0,
+     61.880001068115234,
+     62.560001373291016,
+     57.43000030517578
+    ],
+    "min_tree_clearance_m": [
+     -0.46,
+     -0.498,
+     -0.497,
+     -0.468,
+     -0.407
+    ],
+    "saccades": [
+     23,
+     14,
+     26,
+     30,
+     25
+    ],
+    "formation_error_median_m": [
+     null,
+     0.925,
+     1.335,
+     2.033,
+     0.518
+    ],
+    "formation_error_p90_m": [
+     null,
+     2.79,
+     2.086,
+     3.939,
+     1.598
+    ]
+   },
+   "tree_contacts_per_100m": 12.45,
+   "drone_contacts_per_100m": 0.69,
+   "drones_clean_and_through": 0,
+   "saccades_per_s": 0.197,
+   "formation_error_median_m": 1.16,
+   "formation_hold": true
+  },
+  {
+   "tag": "forest_s0_straight",
+   "kind": "straight",
+   "world": "forest_s0",
+   "drones": 5,
+   "ticks": 12115,
+   "sim_s": 109.03,
+   "stale_ticks": 270,
+   "per_drone": {
+    "tree_contacts": [
+     6,
+     8,
+     5,
+     2,
+     5
+    ],
+    "drone_contacts": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reached_goal": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "time_to_goal_s": [
+     97.78,
+     103.82,
+     103.81,
+     109.03,
+     109.0
+    ],
+    "path_m": [
+     38.209999084472656,
+     39.66999816894531,
+     39.68000030517578,
+     41.0099983215332,
+     41.02000045776367
+    ],
+    "min_tree_clearance_m": [
+     -0.471,
+     -0.372,
+     -0.473,
+     -0.365,
+     -0.464
+    ],
+    "saccades": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "formation_error_median_m": [
+     null,
+     0.186,
+     0.186,
+     0.189,
+     0.189
+    ],
+    "formation_error_p90_m": [
+     null,
+     0.192,
+     0.202,
+     0.201,
+     0.198
+    ]
+   },
+   "tree_contacts_per_100m": 13.03,
+   "drone_contacts_per_100m": 0.0,
+   "drones_clean_and_through": 0,
+   "saccades_per_s": 0.0,
+   "formation_error_median_m": 0.188,
+   "formation_hold": true
+  }
+ ],
+ "paired": {
+  "brain_sacc_minus_reflex": {
+   "mean_contacts_per_drone": 1.8,
+   "ci95": [
+    -0.4,
+    4.0
+   ],
+   "n_drones": 5
+  },
+  "brain_sacc_minus_straight": {
+   "mean_contacts_per_drone": 4.2,
+   "ci95": [
+    2.2,
+    6.2
+   ],
+   "n_drones": 5
+  }
+ }
+}

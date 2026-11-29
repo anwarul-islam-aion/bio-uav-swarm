@@ -1,0 +1,65 @@
+{
+ "world_dir": "sim3d/worlds/forest_s0_n1_kin",
+ "drone": "d0",
+ "clock_seen": true,
+ "timing": {
+  "ticks": 100,
+  "all_fresh_frac": 1.0,
+  "missing_after_warmup": {
+   "/d0/depth_l": 0,
+   "/d0/depth_r": 0,
+   "/d0/imu": 0,
+   "/d0/odometry": 0
+  },
+  "wall_per_tick_ms_median": 14.95038899975043,
+  "sim_time": 0.901,
+  "clock_topic": 0.901
+ },
+ "frames_seen": {
+  "/d0/depth_l": true,
+  "/d0/depth_r": true,
+  "/d0/imu": true,
+  "/d0/odometry": true
+ },
+ "odom_start": [
+  0.0,
+  0.0,
+  1.5
+ ],
+ "depth": {
+  "l": {
+   "pixel_format": 13,
+   "shape": [
+    48,
+    64
+   ],
+   "finite_frac": 0.5218098958333334,
+   "columns_on_trees": 17,
+   "median_meas_over_planar": 1.000080989738507,
+   "median_meas_over_range": 0.9412190718157354,
+   "min_depth": 2.042574644088745
+  },
+  "r": {
+   "pixel_format": 13,
+   "shape": [
+    48,
+    64
+   ],
+   "finite_frac": 0.5087890625,
+   "columns_on_trees": 14,
+   "median_meas_over_planar": 1.0000593391945745,
+   "median_meas_over_range": 0.93637887996173,
+   "min_depth": 2.042576313018799
+  }
+ },
+ "seg": {},
+ "kinematic_circle": {
+  "expected_radius": 0.5,
+  "radius_mean": 0.5000000074836147,
+  "radius_sd": 6.670347541965509e-05,
+  "end_minus_start": 0.005092631789047673,
+  "path_length": 3.1364895450102823,
+  "expected_path": 3.141592653589793,
+  "z_range": 0.0
+ }
+}

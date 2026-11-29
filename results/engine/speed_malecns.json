@@ -1,0 +1,182 @@
+{
+ "graph": {
+  "source": "data/male_cns/v1.0/connectome-weights-male-cns-v1.0-minconf-0.5-significant-only.feather",
+  "load_s": 1.8,
+  "rows_in_file": 25568639,
+  "neurons": 166700,
+  "edges": 25560079,
+  "synapses_in_graph": 124013549,
+  "nt_missing": 178,
+  "inhibitory_neurons": 51371
+ },
+ "load_s": 2.0,
+ "w_syn": 0.1439,
+ "n_LPLC2": 185,
+ "superclasses": {
+  "ol_intrinsic": 89403,
+  "cb_intrinsic": 32164,
+  "vnc_intrinsic": 13161,
+  "visual_projection": 9201,
+  "vnc_sensory": 6370,
+  "ol_sensory": 6098,
+  "cb_sensory": 4868,
+  "ascending_neuron": 1846,
+  "descending_neuron": 1314,
+  "vnc_motor": 708,
+  "visual_centrifugal": 563,
+  "sensory_ascending": 537,
+  "cb_motor": 107,
+  "vnc_efferent": 94,
+  "cb_endocrine": 72,
+  "ENS": 50,
+  "vnc_tbc": 38,
+  "vnc_sensory_tbc": 36,
+  "vnc_endocrine": 22,
+  "cb_sensory_tbc": 14,
+  "sensory_descending": 12,
+  "efferent_ascending": 8,
+  "efferent_descending": 4,
+  "cb_efferent": 4,
+  "visual_projection_tbc": 2,
+  "sensory_ascending_tbc": 2,
+  "descending_neuron_tbc": 2
+ },
+ "device": "cuda",
+ "full": {
+  "edges": 25560079,
+  "csr_build_s": 2.36,
+  "graph_MB": 205.8,
+  "trials": 8,
+  "steps": 5000,
+  "wall_s": 11.97,
+  "steps_per_s": 417.9,
+  "realtime_factor_per_trial": 0.3343,
+  "gpu_peak_MB": 472.2,
+  "spikes_per_step_per_trial": 7.3,
+  "n_active": 2018
+ },
+ "k5_protected": {
+  "edges": 7596446,
+  "csr_build_s": 0.64,
+  "graph_MB": 62.1,
+  "trials": 8,
+  "steps": 5000,
+  "wall_s": 11.52,
+  "steps_per_s": 434.1,
+  "realtime_factor_per_trial": 0.3472,
+  "gpu_peak_MB": 254.7,
+  "spikes_per_step_per_trial": 5.9,
+  "n_active": 1551,
+  "protected_edges": 1998216,
+  "sensory_neurons": 17937,
+  "inhibitory_hubs": 514,
+  "edges_k5_unprotected": 6235088
+ },
+ "full_top15": [
+  {
+   "type": "PVLP011",
+   "superclass": "cb_intrinsic",
+   "rate_Hz": 259.0
+  },
+  {
+   "type": "PVLP011",
+   "superclass": "cb_intrinsic",
+   "rate_Hz": 243.8
+  },
+  {
+   "type": "PVLP069",
+   "superclass": "cb_intrinsic",
+   "rate_Hz": 241.8
+  },
+  {
+   "type": "PVLP069",
+   "superclass": "cb_intrinsic",
+   "rate_Hz": 220.0
+  },
+  {
+   "type": "DNp01",
+   "superclass": "descending_neuron",
+   "rate_Hz": 210.0
+  },
+  {
+   "type": "AVLP531",
+   "superclass": "cb_intrinsic",
+   "rate_Hz": 196.8
+  },
+  {
+   "type": "DNp01",
+   "superclass": "descending_neuron",
+   "rate_Hz": 194.8
+  },
+  {
+   "type": "DNp103",
+   "superclass": "descending_neuron",
+   "rate_Hz": 193.0
+  },
+  {
+   "type": "DNp103",
+   "superclass": "descending_neuron",
+   "rate_Hz": 190.0
+  },
+  {
+   "type": "DNp04",
+   "superclass": "descending_neuron",
+   "rate_Hz": 179.0
+  },
+  {
+   "type": "PVLP151",
+   "superclass": "cb_intrinsic",
+   "rate_Hz": 174.0
+  },
+  {
+   "type": "PVLP111",
+   "superclass": "cb_intrinsic",
+   "rate_Hz": 173.8
+  },
+  {
+   "type": "PVLP111",
+   "superclass": "cb_intrinsic",
+   "rate_Hz": 172.0
+  },
+  {
+   "type": "PVLP111",
+   "superclass": "cb_intrinsic",
+   "rate_Hz": 169.5
+  },
+  {
+   "type": "AVLP531",
+   "superclass": "cb_intrinsic",
+   "rate_Hz": 166.5
+  }
+ ],
+ "dn_rates_full": {
+  "DNp03": [
+   0.0,
+   0.0
+  ],
+  "DNp01": [
+   194.8,
+   210.0
+  ],
+  "DNp02": [
+   0.0,
+   0.0
+  ],
+  "DNp04": [
+   149.5,
+   179.0
+  ],
+  "DNp11": [
+   1.5,
+   0.0
+  ],
+  "DNa02": [
+   0.0,
+   0.0
+  ],
+  "DNp15": [
+   0.0,
+   0.0
+  ]
+ }
+}

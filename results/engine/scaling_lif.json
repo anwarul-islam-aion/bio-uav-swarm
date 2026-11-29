@@ -1,0 +1,19 @@
+{
+ "impl": "lif",
+ "n_driven": 357,
+ "B1": {
+  "ms_per_step": 1.545,
+  "realtime_x_per_trial": 0.0647,
+  "spikes_per_step_per_trial": 14.6
+ },
+ "B8": {
+  "ms_per_step": 2.332,
+  "realtime_x_per_trial": 0.0429,
+  "spikes_per_step_per_trial": 14.6
+ },
+ "B32": {
+  "ms_per_step": 5.732,
+  "realtime_x_per_trial": 0.0174,
+  "spikes_per_step_per_trial": 14.5
+ }
+}

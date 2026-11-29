@@ -1,0 +1,128 @@
+{
+ "design": "does adding attraction to the fitted R2 rule reproduce the flies'\ng(r) shape that R2 still misses on held-out videos?\n\nRun after F1 (group_sim_v3.json) passed but left a flat simulated g(r)\n(about 1) where held-out videos show a 1.4-1.6 peak (two videos) or a depletion out to 2 BL (two videos).\nSame data, own dynamics, statistics, null, loss, training / test split and replicates as group_sim.py.\n  R3 = R2 at the F1 fit (r_f 2.0 BL, s_f 0.75, r_c 0.8 BL) + attraction: when the nearest neighbour is\n       between r_c and r_a BL (any bearing), the heading turns towards it by k_a rad per 0.1 s step.\n  Fit: grid r_a in {1.5, 2.0, 2.5, 3.0} x k_a in {0.05, 0.1, 0.2, 0.3} on the 17 training videos\n       (mean loss, 2 replicates), R2 (k_a = 0) included as a grid point.\n  Test: the 4 control videos, R2 vs R3(best), 6 replicates. Pass = R3 below R2 on >= 3 of 4 held-out\n       videos and the bootstrap CI of the mean difference excludes 0. If the fit picks k_a = 0, R3 = R2 and\n       the test is not run (reported as \"no attraction selected\").\n  Also reported: the g(r) component alone (the motivating defect).\nAmended 2026-11-14, before the full run (docs/VERIFY_REPORT.md, C2): the F1 grid has no point without\nslowing, and its loss hardly depends on r_f and s_f (only r_c = 0.8 BL is identified). So the held-out\nvideos also get \"R2_noslow\" (R2 with s_f = 1): a descriptive ablation, R2_noslow - R2 with its bootstrap\nCI, no pass rule. It is evaluated whether or not an attraction is selected.\n",
+ "grid_r_a_k_a": [
+  [
+   0.0,
+   0.0
+  ],
+  [
+   1.5,
+   0.05
+  ],
+  [
+   1.5,
+   0.1
+  ]
+ ],
+ "quick": true,
+ "R2_fixed": [
+  2.0,
+  0.75,
+  0.8
+ ],
+ "fitted_R3": [
+  3,
+  2.0,
+  0.75,
+  0.8,
+  0.0,
+  0.0
+ ],
+ "train_mean_loss": {
+  "(0.0, 0.0)": 0.08637,
+  "(1.5, 0.05)": 0.0994,
+  "(1.5, 0.1)": 0.12545
+ },
+ "train_videos": [
+  "NorpA_JRC_SS36564_RigB_20210903T081150",
+  "nochr_TrpA65F12_Unknown_RigC_20201212T163727"
+ ],
+ "test_videos": [
+  "CsChr_JHS_K_85321_RigD_20210903T075652"
+ ],
+ "test": [
+  {
+   "video": "CsChr_JHS_K_85321_RigD_20210903T075652",
+   "loss": {
+    "R2": 0.13130071818765035,
+    "R2_noslow": 0.08641965549022594
+   },
+   "components_g_bearing_speed": {
+    "R2": [
+     0.08837861074961836,
+     0.011985214159021339,
+     0.030936893279010648
+    ],
+    "R2_noslow": [
+     0.06483775031980256,
+     0.014540725839098354,
+     0.007041179331325031
+    ]
+   },
+   "g_real": [
+    0.0,
+    0.0,
+    0.123,
+    1.164,
+    1.418,
+    1.518,
+    1.507,
+    1.318,
+    1.29,
+    1.294,
+    1.353,
+    1.332,
+    1.047,
+    1.07,
+    1.06
+   ],
+   "g_sim": {
+    "R2": [
+     0.0,
+     0.0,
+     0.41,
+     0.873,
+     1.078,
+     1.04,
+     1.108,
+     1.114,
+     1.025,
+     0.982,
+     0.901,
+     0.89,
+     0.865,
+     1.021,
+     0.946
+    ],
+    "R2_noslow": [
+     0.0,
+     0.0,
+     0.463,
+     0.853,
+     1.213,
+     1.14,
+     1.043,
+     1.037,
+     1.06,
+     1.049,
+     1.043,
+     1.077,
+     1.063,
+     1.045,
+     0.978
+    ]
+   }
+  }
+ ],
+ "R2_noslow_minus_R2": {
+  "mean": -0.04488106269742441,
+  "ci95": [
+   -0.04488106269742441,
+   -0.04488106269742441
+  ],
+  "videos_noslow_better": 1
+ },
+ "pass": false,
+ "note": "no attraction selected (k_a = 0): R3 = R2",
+ "wall_s": 10
+}

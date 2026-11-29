@@ -1,0 +1,46 @@
+{
+ "rows": [
+  {
+   "r_sep": 0.3,
+   "all_contacts_per_100m": 0.0,
+   "tree_contacts_per_100m": 0.0,
+   "drone_contacts_per_100m": 0.0,
+   "drones_without_contact": 60,
+   "median_nn_m": 0.789,
+   "coverage_per_world": 0.933,
+   "saccades_per_s": 0.358
+  },
+  {
+   "r_sep": 0.5,
+   "all_contacts_per_100m": 0.0,
+   "tree_contacts_per_100m": 0.0,
+   "drone_contacts_per_100m": 0.0,
+   "drones_without_contact": 60,
+   "median_nn_m": 0.801,
+   "coverage_per_world": 0.932,
+   "saccades_per_s": 0.352
+  },
+  {
+   "r_sep": 0.8,
+   "all_contacts_per_100m": 0.11,
+   "tree_contacts_per_100m": 0.0,
+   "drone_contacts_per_100m": 0.11,
+   "drones_without_contact": 58,
+   "median_nn_m": 0.849,
+   "coverage_per_world": 0.932,
+   "saccades_per_s": 0.357
+  },
+  {
+   "r_sep": 1.2,
+   "all_contacts_per_100m": 0.11,
+   "tree_contacts_per_100m": 0.0,
+   "drone_contacts_per_100m": 0.11,
+   "drones_without_contact": 58,
+   "median_nn_m": 0.908,
+   "coverage_per_world": 0.938,
+   "saccades_per_s": 0.351
+  }
+ ],
+ "chosen_r_sep": 0.3,
+ "rule": "fewest contacts, tie -> smallest r_sep"
+}

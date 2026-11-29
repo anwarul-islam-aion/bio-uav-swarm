@@ -1,0 +1,70 @@
+{
+ "args": {
+  "host": "0.0.0.0",
+  "port": 5555,
+  "kind": "brain_rule",
+  "loom_gain": 1.0,
+  "side_gain": "0.7925,1",
+  "reflex_thr": 0.3,
+  "r_sep": 0.3,
+  "rule": "auto",
+  "r3": false,
+  "bl_m": 0.4,
+  "v_fly": 3.91,
+  "speed": 0.5,
+  "rand_rate": 1.0,
+  "heading_hold": 1.0,
+  "hold_slots": "0,1,-1,1,-1",
+  "hold_spacing": 1.5,
+  "yoke_from": "",
+  "seed": 0,
+  "tag": "forest_s0_kin_brain_rule"
+ },
+ "ok": true,
+ "ticks": 13333,
+ "sim_s": 119.997,
+ "wall_s": 1266.0,
+ "saccades_per_drone": [
+  82,
+  94,
+  56,
+  105,
+  112
+ ],
+ "saccades_per_s": 0.748,
+ "left_fraction": 0.468,
+ "formation_hold": {
+  "slots": [
+   0,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "spacing": 1.5,
+  "anchor_in_view_frac": [
+   0.0,
+   0.236,
+   0.187,
+   0.223,
+   0.272
+  ],
+  "slot_error_median_m": [
+   null,
+   0.357,
+   0.071,
+   0.155,
+   0.815
+  ]
+ },
+ "rule": {
+  "r_f_bl": 2.0,
+  "s_f": 0.75,
+  "r_c_bl": 0.8,
+  "r_f_m": 0.8,
+  "r_c_m": 0.32000000000000006,
+  "turn_rate": 1.59846547314578,
+  "bl_m": 0.4,
+  "v_fly_bl_s": 3.91
+ }
+}

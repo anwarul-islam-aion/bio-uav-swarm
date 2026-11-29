@@ -1,0 +1,187 @@
+{
+ "design": "Fly groups, step 2: does a simple interaction rule reproduce fly group structure on held-out videos?\n\nDesign fixed before running. FlyMABe2022 v3 test1.\nPer video, 10 Hz (every 15 frames), body lengths (BL):\n  own dynamics (no interactions), fitted from that video's own tracks:\n    walk/stop Markov switching (step speed >= 0.5 BL/s = walking);\n    walking speed: empirical marginal, AR(1) on normal scores (Gaussian copula);\n    heading change while walking: empirical marginal, AR(1) on normal scores; while stopped: empirical, iid;\n    circular arena (radius from the data); at the wall the agent is put back on the rim and its heading\n    is set to the nearer tangent (wall following).\n  rules: R0 none (overlap allowed); R1 hard core (a move that would bring two centres within 0.5 BL is\n    cancelled and the heading jitters by up to 45 deg); R2 = R1 + response field: nearest neighbour within\n    r_f BL in the frontal 90 deg -> speed x s_f; any neighbour within r_c BL -> no stopping (a stopped agent\n    starts walking with p 0.5 per step) and, if that neighbour is in the front half, turn away by 0.5 rad.\n  targets, computed identically on real and simulated tracks (statistics frames every 0.2 s, null = each\n    track circularly shifted by its own random lag >= 60 s):\n    g(r) for 0-3 BL in 0.2 BL bins; 8-sector bearing ratio of partners < 2 BL; mean-speed ratio\n    (real / null) with the nearest neighbour in the frontal sector at < 1 and 1-1.5 BL.\n  loss per video = mean sq. error of g (bins with >= 20 null pairs) + of the bearing ratios + of the\n    speed ratios (bins with >= 20 samples).\nFit: R2 grid (r_f x s_f x r_c, 36 points) on the 17 non-control videos (mean loss, 2 replicates).\nTest: the 4 control videos (never used in fitting): R0, R1, R2(best), 6 replicates each; per-video loss\ndifference, bootstrap over videos. Pass = R2 below R1 on >= 3 of 4 held-out videos and CI excludes 0.\n",
+ "grid_r_f_s_f_r_c": [
+  [
+   1.0,
+   0.25,
+   0.6
+  ],
+  [
+   1.0,
+   0.25,
+   0.8
+  ],
+  [
+   1.0,
+   0.25,
+   1.0
+  ]
+ ],
+ "quick": true,
+ "fitted_R2": [
+  2,
+  1.0,
+  0.25,
+  1.0
+ ],
+ "train_videos": [
+  "NorpA_JRC_SS36564_RigB_20210903T081150",
+  "nochr_TrpA65F12_Unknown_RigC_20201212T163727"
+ ],
+ "test_videos": [
+  "CsChr_JHS_K_85321_RigD_20210903T075652"
+ ],
+ "train_mean_loss": {
+  "R0": 0.35127675680848375,
+  "R1": 0.5395694970322689,
+  "R2_best": 0.06805521799942174,
+  "R2_grid": {
+   "(1.0, 0.25, 0.6)": 0.29083,
+   "(1.0, 0.25, 0.8)": 0.1397,
+   "(1.0, 0.25, 1.0)": 0.06806
+  }
+ },
+ "test": [
+  {
+   "video": "CsChr_JHS_K_85321_RigD_20210903T075652",
+   "loss": {
+    "R0": 0.2970737100313662,
+    "R1": 0.540872662763843,
+    "R2": 0.19188059684417688
+   },
+   "components_g_bearing_speed": {
+    "R0": [
+     0.25187571056474095,
+     0.03759266118304869,
+     0.007605338283576563
+    ],
+    "R1": [
+     0.3157470751508418,
+     0.023663119813216588,
+     0.20146246779978466
+    ],
+    "R2": [
+     0.12128144263026884,
+     0.010903490456793693,
+     0.05969566375711434
+    ]
+   },
+   "g_real": [
+    0.0,
+    0.0,
+    0.123,
+    1.164,
+    1.418,
+    1.518,
+    1.507,
+    1.318,
+    1.29,
+    1.294,
+    1.353,
+    1.332,
+    1.047,
+    1.07,
+    1.06
+   ],
+   "g_sim_R0_R1_R2": [
+    [
+     0.955,
+     1.016,
+     0.904,
+     0.856,
+     0.912,
+     1.065,
+     1.026,
+     1.125,
+     0.988,
+     1.017,
+     1.005,
+     1.007,
+     1.096,
+     1.029,
+     1.069
+    ],
+    [
+     0.0,
+     0.0,
+     1.865,
+     1.513,
+     0.995,
+     0.895,
+     0.886,
+     1.026,
+     0.987,
+     1.019,
+     0.906,
+     0.934,
+     1.025,
+     1.112,
+     0.944
+    ],
+    [
+     0.0,
+     0.0,
+     0.368,
+     0.619,
+     0.741,
+     1.084,
+     1.028,
+     1.042,
+     0.961,
+     0.952,
+     0.942,
+     0.999,
+     0.994,
+     1.028,
+     1.008
+    ]
+   ],
+   "bearing_real": [
+    0.665,
+    1.169,
+    0.974,
+    1.14,
+    1.074,
+    1.19,
+    1.196,
+    0.725
+   ],
+   "bearing_sim_R2": [
+    0.828,
+    1.197,
+    1.06,
+    1.036,
+    0.928,
+    1.065,
+    1.156,
+    0.782
+   ],
+   "speed_ratio_real": [
+    0.883,
+    1.012
+   ],
+   "speed_ratio_sim_R2": [
+    1.204,
+    0.883
+   ]
+  }
+ ],
+ "R2_minus_R1": {
+  "mean": -0.34899206591966614,
+  "ci95": [
+   -0.34899206591966614,
+   -0.34899206591966614
+  ],
+  "videos_R2_better": 1
+ },
+ "R1_minus_R0": {
+  "mean": 0.24379895273247687,
+  "ci95": [
+   0.24379895273247687,
+   0.24379895273247687
+  ],
+  "videos_R1_better": 0
+ },
+ "pass": false,
+ "wall_s": 33
+}

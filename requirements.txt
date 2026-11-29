@@ -1,0 +1,12 @@
+# Core environment (Python 3.12). Install PyTorch with CUDA first, from https://pytorch.org
+torch>=2.5
+numpy>=2.0
+scipy>=1.13
+pandas>=2.2
+pyarrow>=16
+matplotlib>=3.9
+pillow>=10
+pytest>=8
+# optional: fused GPU kernels via torch.compile
+# triton            (Linux)
+# triton-windows    (Windows)

@@ -1,0 +1,74 @@
+{
+ "brain_sacc": {
+  "replay_matches_stored_collisions": true,
+  "saccades": 612,
+  "saccades_with_loom_asymmetry": 612,
+  "away_fraction": 0.881,
+  "loom_at_onset_median": 0.094,
+  "loom_all_ticks_median": 0.072,
+  "clearance_at_onset_median_m": 1.473,
+  "clearance_all_ticks_median_m": 1.591,
+  "ttc_at_onset_median_s": 4.49,
+  "ttc_all_ticks_median_s": 5.58
+ },
+ "yoked_brain_sacc": {
+  "replay_matches_stored_collisions": true,
+  "saccades": 612,
+  "saccades_with_loom_asymmetry": 612,
+  "away_fraction": 0.498,
+  "loom_at_onset_median": 0.117,
+  "loom_all_ticks_median": 0.114,
+  "clearance_at_onset_median_m": 1.056,
+  "clearance_all_ticks_median_m": 1.053,
+  "ttc_at_onset_median_s": 3.61,
+  "ttc_all_ticks_median_s": 3.67
+ },
+ "rand_sacc": {
+  "replay_matches_stored_collisions": true,
+  "saccades": 591,
+  "saccades_with_loom_asymmetry": 591,
+  "away_fraction": 0.465,
+  "loom_at_onset_median": 0.125,
+  "loom_all_ticks_median": 0.123,
+  "clearance_at_onset_median_m": 0.992,
+  "clearance_all_ticks_median_m": 1.008,
+  "ttc_at_onset_median_s": 3.48,
+  "ttc_all_ticks_median_s": 3.5
+ },
+ "reflex": {
+  "replay_matches_stored_collisions": true,
+  "saccades": 26,
+  "saccades_with_loom_asymmetry": 26,
+  "away_fraction": 1.0,
+  "loom_at_onset_median": 0.502,
+  "loom_all_ticks_median": 0.118,
+  "clearance_at_onset_median_m": 0.205,
+  "clearance_all_ticks_median_m": 0.922,
+  "ttc_at_onset_median_s": 0.5,
+  "ttc_all_ticks_median_s": 3.76
+ },
+ "brain_full": {
+  "replay_matches_stored_collisions": true,
+  "saccades": 610,
+  "saccades_with_loom_asymmetry": 610,
+  "away_fraction": 0.907,
+  "loom_at_onset_median": 0.094,
+  "loom_all_ticks_median": 0.072,
+  "clearance_at_onset_median_m": 1.484,
+  "clearance_all_ticks_median_m": 1.591,
+  "ttc_at_onset_median_s": 4.51,
+  "ttc_all_ticks_median_s": 5.46
+ },
+ "yoked_brain_full": {
+  "replay_matches_stored_collisions": true,
+  "saccades": 610,
+  "saccades_with_loom_asymmetry": 610,
+  "away_fraction": 0.52,
+  "loom_at_onset_median": 0.125,
+  "loom_all_ticks_median": 0.119,
+  "clearance_at_onset_median_m": 1.048,
+  "clearance_all_ticks_median_m": 1.035,
+  "ttc_at_onset_median_s": 3.65,
+  "ttc_all_ticks_median_s": 3.65
+ }
+}

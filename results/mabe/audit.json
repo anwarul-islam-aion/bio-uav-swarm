@@ -1,0 +1,219 @@
+{
+ "file": "data\\mabe22\\fly_group_train.npy",
+ "structure": {
+  "type": "dict",
+  "n_keys": 3,
+  "first_keys": [
+   "keypoint_vocabulary",
+   "vocabulary",
+   "sequences"
+  ],
+  "first_value": {
+   "type": "list",
+   "len": 24
+  }
+ },
+ "keypoint_vocabulary": [
+  [
+   "wing_left_x",
+   "wing_left_y"
+  ],
+  [
+   "wing_right_x",
+   "wing_right_y"
+  ],
+  [
+   "antennae_x_mm",
+   "antennae_y_mm"
+  ],
+  [
+   "right_eye_x_mm",
+   "right_eye_y_mm"
+  ],
+  [
+   "left_eye_x_mm",
+   "left_eye_y_mm"
+  ],
+  [
+   "left_shoulder_x_mm",
+   "left_shoulder_y_mm"
+  ],
+  [
+   "right_shoulder_x_mm",
+   "right_shoulder_y_mm"
+  ],
+  [
+   "end_notum_x_mm",
+   "end_notum_y_mm"
+  ],
+  [
+   "end_abdomen_x_mm",
+   "end_abdomen_y_mm"
+  ],
+  [
+   "middle_left_b_x_mm",
+   "middle_left_b_y_mm"
+  ],
+  [
+   "middle_left_e_x_mm",
+   "middle_left_e_y_mm"
+  ],
+  [
+   "middle_right_b_x_mm",
+   "middle_right_b_y_mm"
+  ],
+  [
+   "middle_right_e_x_mm",
+   "middle_right_e_y_mm"
+  ],
+  [
+   "tip_front_right_x_mm",
+   "tip_front_right_y_mm"
+  ],
+  [
+   "tip_middle_right_x_mm",
+   "tip_middle_right_y_mm"
+  ],
+  [
+   "tip_back_right_x_mm",
+   "tip_back_right_y_mm"
+  ],
+  [
+   "tip_back_left_x_mm",
+   "tip_back_left_y_mm"
+  ],
+  [
+   "tip_middle_left_x_mm",
+   "tip_middle_left_y_mm"
+  ],
+  [
+   "tip_front_left_x_mm",
+   "tip_front_left_y_mm"
+  ],
+  [
+   "x_mm",
+   "y_mm"
+  ],
+  [
+   "cos_ori",
+   "sin_ori"
+  ],
+  [
+   "maj_ax_mm",
+   "min_ax_mm"
+  ],
+  [
+   "body_area_mm2",
+   "fg_area_mm2"
+  ],
+  [
+   "img_contrast",
+   "min_fg_dist"
+  ]
+ ],
+ "label_vocabulary": [
+  "control",
+  "pC1dpublished1_newstim_offvson",
+  "perframe_aggression"
+ ],
+ "n_sequences": 426,
+ "sequence_keys": [
+  "annotations",
+  "keypoints"
+ ],
+ "first_sequence": {
+  "keypoints": {
+   "type": "ndarray",
+   "shape": [
+    4500,
+    11,
+    24,
+    2
+   ],
+   "dtype": "float32"
+  },
+  "annotations": {
+   "type": "ndarray",
+   "shape": [
+    3,
+    4500
+   ],
+   "dtype": "float32"
+  }
+ },
+ "frames_per_sequence": {
+  "min": 4500,
+  "median": 4500.0,
+  "max": 4500
+ },
+ "flies_present_per_sequence": {
+  "min": 9,
+  "median": 10.0,
+  "max": 10
+ },
+ "assumed_fps": 150.0,
+ "nan_fraction_xy": {
+  "median": 0.0,
+  "max": 2.4691358024691357e-05
+ },
+ "median_speed_mm_s": {
+  "p10": 1.1322164917300497,
+  "p50": 3.7780626284606322,
+  "p90": 7.488332507541511
+ },
+ "body_length_mm": {
+  "p10": 2.530147969722748,
+  "p50": 2.7326629757881165,
+  "p90": 2.915162682533264
+ },
+ "arena_radius_p99_mm": {
+  "p50": 28.841947812130527,
+  "max": 40.67844393538572
+ },
+ "identity_jump_rate_per_fly_frame": 2.1231286577115507e-05,
+ "identity_jumps_total": 388,
+ "nn_distance_bodylengths": {
+  "p10": 1.0453846195615313,
+  "p50": 2.336943098848675,
+  "p90": 5.374370397396798
+ },
+ "label_coverage_fraction_mean": {
+  "control": 0.7371763171622328,
+  "pC1dpublished1_newstim_offvson": 0.056338028169014086,
+  "perframe_aggression": 0.00012363067292644756
+ },
+ "signature_nearest_dist_mm": {
+  "p05": 0.009795833333333389,
+  "p25": 0.012011111111111047,
+  "p50": 0.015757222222222193,
+  "p75": 0.02039750000000001
+ },
+ "continuity_links_below_0p5mm": 7,
+ "sessions_by_continuity": 419,
+ "nn_bearing_hist_24bins_from_-180deg": [
+  63214,
+  54282,
+  50228,
+  47049,
+  45276,
+  46031,
+  45023,
+  47715,
+  47797,
+  50246,
+  51578,
+  61310,
+  63060,
+  51513,
+  48461,
+  47967,
+  46016,
+  44424,
+  43428,
+  46146,
+  47712,
+  49990,
+  56853,
+  63270
+ ]
+}

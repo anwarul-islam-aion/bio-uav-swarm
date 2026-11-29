@@ -1,0 +1,165 @@
+{
+ "runs": [
+  {
+   "tag": "forest_s0_kin_reflex_nohold",
+   "kind": "reflex",
+   "world": "forest_s0_kin",
+   "drones": 5,
+   "ticks": 8400,
+   "sim_s": 75.6,
+   "stale_ticks": 173,
+   "per_drone": {
+    "tree_contacts": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "drone_contacts": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reached_goal": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "time_to_goal_s": [
+     NaN,
+     NaN,
+     NaN,
+     NaN,
+     NaN
+    ],
+    "path_m": [
+     37.790000915527344,
+     37.790000915527344,
+     37.790000915527344,
+     37.790000915527344,
+     37.790000915527344
+    ],
+    "min_tree_clearance_m": [
+     0.166,
+     0.274,
+     0.22,
+     0.206,
+     0.243
+    ],
+    "saccades": [
+     9,
+     8,
+     6,
+     5,
+     6
+    ],
+    "formation_error_median_m": [
+     null,
+     0.305,
+     1.318,
+     0.921,
+     0.923
+    ],
+    "formation_error_p90_m": [
+     null,
+     0.912,
+     1.584,
+     1.386,
+     2.763
+    ]
+   },
+   "tree_contacts_per_100m": 0.0,
+   "drone_contacts_per_100m": 0.0,
+   "drones_clean_and_through": 0,
+   "saccades_per_s": 0.09,
+   "formation_error_median_m": 0.897,
+   "formation_hold": false
+  },
+  {
+   "tag": "forest_s0_kin_reflex_holdtrial",
+   "kind": "reflex",
+   "world": "forest_s0_kin",
+   "drones": 5,
+   "ticks": 6667,
+   "sim_s": 60.0,
+   "stale_ticks": 569,
+   "per_drone": {
+    "tree_contacts": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "drone_contacts": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reached_goal": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "time_to_goal_s": [
+     NaN,
+     NaN,
+     NaN,
+     NaN,
+     NaN
+    ],
+    "path_m": [
+     25.5,
+     25.18000030517578,
+     25.739999771118164,
+     25.43000030517578,
+     25.299999237060547
+    ],
+    "min_tree_clearance_m": [
+     0.22,
+     0.23,
+     0.217,
+     0.146,
+     0.125
+    ],
+    "saccades": [
+     4,
+     2,
+     5,
+     4,
+     2
+    ],
+    "formation_error_median_m": [
+     null,
+     0.097,
+     0.161,
+     0.137,
+     0.089
+    ],
+    "formation_error_p90_m": [
+     null,
+     0.303,
+     0.499,
+     0.45,
+     0.412
+    ]
+   },
+   "tree_contacts_per_100m": 0.0,
+   "drone_contacts_per_100m": 0.0,
+   "drones_clean_and_through": 0,
+   "saccades_per_s": 0.057,
+   "formation_error_median_m": 0.111,
+   "formation_hold": true
+  }
+ ],
+ "paired": {}
+}

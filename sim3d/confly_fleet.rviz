@@ -1,0 +1,70 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Cell Size: 2
+      Plane Cell Count: 30
+      Offset:
+        X: 18
+        Y: 0
+        Z: 0
+      Color: 160; 160; 164
+      Alpha: 0.3
+    - Class: rviz_default_plugins/MarkerArray
+      Name: CONFLY fleet
+      Enabled: true
+      Topic:
+        Value: /confly/markers
+        Depth: 5
+        Durability Policy: Volatile
+        Reliability Policy: Reliable
+    - Class: rviz_default_plugins/Image
+      Name: d0 depth left
+      Enabled: true
+      Topic:
+        Value: /d0/depth_l
+        Depth: 1
+        Reliability Policy: Best Effort
+      Normalize Range: false
+      Min Value: 0
+      Max Value: 8
+    - Class: rviz_default_plugins/Image
+      Name: d0 depth right
+      Enabled: true
+      Topic:
+        Value: /d0/depth_r
+        Depth: 1
+        Reliability Policy: Best Effort
+      Normalize Range: false
+      Min Value: 0
+      Max Value: 8
+  Enabled: true
+  Global Options:
+    Background Color: 48; 48; 60
+    Fixed Frame: world
+    Frame Rate: 10
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Interact
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Name: Current View
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 0
+      Distance: 14
+      Pitch: 0.75
+      Yaw: 3.14
+      Target Frame: fleet
+Window Geometry:
+  Width: 1500
+  Height: 900

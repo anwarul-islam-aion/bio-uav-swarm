@@ -1,0 +1,34 @@
+{
+ "figure": "single_uav",
+ "generated": "2026-11-26 07:24",
+ "inputs_found": [
+  "results/stageA/avoid_t1_cal_lg0.05.json",
+  "results/stageA/avoid_t1_cal_lg0.1.json",
+  "results/stageA/avoid_t1_cal_s0.json",
+  "results/stageA/avoid_t1_cal_s1.json",
+  "results/stageA/avoid_t1_cal_s2.json",
+  "results/stageA/avoid_t1_rt0.3_s0.json",
+  "results/stageA/avoid_t1_rt0.3_s1.json",
+  "results/stageA/avoid_t1_rt0.3_s2.json",
+  "results/stageA/avoid_v2.json",
+  "results/stageA/avoid_v2_lg0.05.json",
+  "results/stageA/avoid_v2_lg0.1.json",
+  "results/stageA/avoid_v2_lg0.25.json",
+  "results/stageA/avoid_v2_lg0.5.json",
+  "results/stageA/avoid_v2_rt0.05.json",
+  "results/stageA/avoid_v2_rt0.1.json",
+  "results/stageA/avoid_v2_rt0.2.json",
+  "results/stageA/avoid_v2_rt0.3.json",
+  "results/stageA/avoid_v2_rt1.0.json",
+  "results/stageA/replay_t1_cal_s0.json",
+  "results/stageA/replay_t1_cal_s1.json",
+  "results/stageA/replay_t1_cal_s2.json"
+ ],
+ "panels": {
+  "a": "S3 runs ['t1_cal_s0', 't1_cal_s1', 't1_cal_s2'] (finished brain runs only), mean +- 95% bootstrap CI within seed, dots = agents",
+  "b": "paired brain - other collisions per agent, 95% bootstrap CI within seed",
+  "c": "collisions/100 m vs mean commanded |yaw rate| (gusts excluded); labels = threshold or gain; seed 0",
+  "d": "away fraction at saccade onset, replays ['t1_cal_s0', 't1_cal_s1', 't1_cal_s2'], 95% bootstrap over agents"
+ },
+ "layout": "two-column plot sizes"
+}

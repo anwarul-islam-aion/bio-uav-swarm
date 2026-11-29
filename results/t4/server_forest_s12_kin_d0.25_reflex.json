@@ -1,0 +1,61 @@
+{
+ "args": {
+  "host": "0.0.0.0",
+  "port": 5555,
+  "kind": "reflex",
+  "loom_gain": 1.0,
+  "side_gain": "0.7925,1",
+  "reflex_thr": 0.3,
+  "r_sep": 0.3,
+  "rule": "auto",
+  "r3": false,
+  "bl_m": 0.4,
+  "v_fly": 3.91,
+  "speed": 0.5,
+  "rand_rate": 1.0,
+  "heading_hold": 1.0,
+  "hold_slots": "0,1,-1,1,-1",
+  "hold_spacing": 1.5,
+  "yoke_from": "",
+  "seed": 12,
+  "tag": "forest_s12_kin_d0.25_reflex"
+ },
+ "ok": true,
+ "ticks": 12252,
+ "sim_s": 110.268,
+ "wall_s": 741.8,
+ "saccades_per_drone": [
+  31,
+  25,
+  25,
+  26,
+  15
+ ],
+ "saccades_per_s": 0.221,
+ "left_fraction": 0.221,
+ "formation_hold": {
+  "slots": [
+   0,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "spacing": 1.5,
+  "anchor_in_view_frac": [
+   0.0,
+   0.302,
+   0.292,
+   0.187,
+   0.434
+  ],
+  "slot_error_median_m": [
+   null,
+   1.257,
+   0.181,
+   0.108,
+   0.583
+  ]
+ },
+ "rule": null
+}

@@ -1,0 +1,24 @@
+{
+ "figure": "circuit",
+ "generated": "2026-11-26 07:25",
+ "inputs_found": [
+  "results/stageA/avoid_t1_cal_lg0.05.json",
+  "results/stageA/avoid_t1_cal_lg0.1.json",
+  "results/stageA/avoid_t1_cal_s0.json",
+  "results/stageA/avoid_v2.json",
+  "results/stageA/avoid_v2_lg0.05.json",
+  "results/stageA/avoid_v2_lg0.1.json",
+  "results/stageA/avoid_v2_lg0.25.json",
+  "results/stageA/avoid_v2_lg0.5.json",
+  "results/stageA/dnp03_asymmetry.json",
+  "results/stageA/dnp03_calib.json",
+  "results/stageA/lesion_t1.json"
+ ],
+ "panels": {
+  "a": "paired change in collisions/agent vs intact brain, 95% bootstrap CI (run's own); bars = saccades/s; dotted = straight",
+  "b": "mean ipsilateral DNp03 rate vs one-sided looming; thin lines = seeds",
+  "c": "brain_sacc left-saccade fraction vs gain, 95% bootstrap CI over agents, seed 0",
+  "d": "connectome R/L ratios; dotted = calibrated L/R write-in gain"
+ },
+ "layout": "two-column plot sizes"
+}

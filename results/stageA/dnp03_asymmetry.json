@@ -1,0 +1,68 @@
+{
+ "counts": {
+  "LPLC1": {
+   "L": 68,
+   "R": 66
+  },
+  "LPLC4": {
+   "L": 48,
+   "R": 49
+  },
+  "LC4": {
+   "L": 71,
+   "R": 55
+  },
+  "loom_all": {
+   "L": 187,
+   "R": 170
+  },
+  "H2": {
+   "L": 1,
+   "R": 1
+  },
+  "HS": {
+   "L": 3,
+   "R": 3
+  },
+  "DNp03": {
+   "L": 1,
+   "R": 1
+  }
+ },
+ "direct": {
+  "LPLC1_L->DNp03_L": 1988.0,
+  "LPLC1_R->DNp03_L": 0.0,
+  "LPLC4_L->DNp03_L": 1929.0,
+  "LPLC4_R->DNp03_L": 0.0,
+  "LC4_L->DNp03_L": 1827.0,
+  "LC4_R->DNp03_L": 0.0,
+  "loom_all_L->DNp03_L": 5744.0,
+  "loom_all_R->DNp03_L": 0.0,
+  "LPLC1_L->DNp03_R": 0.0,
+  "LPLC1_R->DNp03_R": 1614.0,
+  "LPLC4_L->DNp03_R": 0.0,
+  "LPLC4_R->DNp03_R": 1811.0,
+  "LC4_L->DNp03_R": 0.0,
+  "LC4_R->DNp03_R": 680.0,
+  "loom_all_L->DNp03_R": 0.0,
+  "loom_all_R->DNp03_R": 4105.0
+ },
+ "input_to_DNp03": {
+  "L": {
+   "excitatory_synapses": 8303.0,
+   "inhibitory_synapses": 2362.0,
+   "presynaptic_neurons": 696
+  },
+  "R": {
+   "excitatory_synapses": 6316.0,
+   "inhibitory_synapses": 1784.0,
+   "presynaptic_neurons": 660
+  }
+ },
+ "two_hop": {
+  "loom_L->*->DNp03_L": 467405.0,
+  "loom_R->*->DNp03_L": -81627.0,
+  "loom_L->*->DNp03_R": -66595.0,
+  "loom_R->*->DNp03_R": 285534.0
+ }
+}

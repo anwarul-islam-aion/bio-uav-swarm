@@ -1,0 +1,17 @@
+{
+ "figure": "swarm",
+ "generated": "2026-11-26 07:24",
+ "inputs_found": [
+  "results/kernel/pair_corr_v3.json",
+  "results/t4/g4_summary_kinematic.json"
+ ],
+ "panels": {
+  "cond": "w1",
+  "a": "pooled contacts/100 m; hatched = drone-drone",
+  "b": "paired contacts per world, 95% bootstrap CI over worlds",
+  "c": "pooled g(r) over worlds and seeds; bins with >= 20 null pairs; fly band as stored",
+  "d": "g + bearing MSE vs fly control group, 95% bootstrap CI over worlds",
+  "e": "G4 runs pooled by controller; dots = forests"
+ },
+ "layout": "two-column plot sizes"
+}

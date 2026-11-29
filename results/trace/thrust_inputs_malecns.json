@@ -1,0 +1,88 @@
+{
+ "DNg02_direct": [
+  [
+   "IB008",
+   "cb_intrinsic",
+   -1223,
+   3.5
+  ],
+  [
+   "AN07B004",
+   "ascending_neuron",
+   1193,
+   3.4
+  ],
+  [
+   "DNp54",
+   "descending_neuron",
+   -889,
+   2.5
+  ],
+  [
+   "PS117_b",
+   "cb_intrinsic",
+   -727,
+   2.1
+  ],
+  [
+   "IB025",
+   "cb_intrinsic",
+   656,
+   1.9
+  ],
+  [
+   "CL216",
+   "cb_intrinsic",
+   645,
+   1.8
+  ],
+  [
+   "AN06B040",
+   "ascending_neuron",
+   -619,
+   1.8
+  ],
+  [
+   "PS041",
+   "cb_intrinsic",
+   603,
+   1.7
+  ],
+  [
+   "PS005_a",
+   "cb_intrinsic",
+   -582,
+   1.7
+  ],
+  [
+   "PLP124",
+   "cb_intrinsic",
+   564,
+   1.6
+  ],
+  [
+   "IB010",
+   "cb_intrinsic",
+   -538,
+   1.5
+  ],
+  [
+   "GNG544",
+   "cb_intrinsic",
+   490,
+   1.4
+  ]
+ ],
+ "DNg02_2hop_visual": {
+  "LPLC1": 1680,
+  "LoVP26": 1310,
+  "LoVP18": 1056,
+  "LoVP24": 872,
+  "LC22": 851,
+  "LoVP25": 604,
+  "OCG02b": 538,
+  "LPLC4": 386,
+  "LLPC2": 386,
+  "LoVP20": 359
+ }
+}

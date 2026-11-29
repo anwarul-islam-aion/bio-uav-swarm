@@ -1,0 +1,3052 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <world name="snapshot">
+    <physics name="1ms" type="ignored">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>0</real_time_factor>
+    </physics>
+    <scene><ambient>0.55 0.55 0.55 1</ambient><background>0.75 0.85 0.95 1</background><shadows>true</shadows></scene>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors"><render_engine>ogre2</render_engine></plugin>
+    <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu"/>
+    <light type="directional" name="sun">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.9 0.9 0.9 1</diffuse>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="link">
+        <visual name="v">
+          <geometry><plane><normal>0 0 1</normal><size>200 200</size></plane></geometry>
+          <material><ambient>0.3 0.5 0.3 1</ambient><diffuse>0.3 0.5 0.3 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="tree_0">
+      <static>true</static>
+      <pose>23.109 -4.604 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.156</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_1">
+      <static>true</static>
+      <pose>4.496 6.265 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.287</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_2">
+      <static>true</static>
+      <pose>22.199 4.590 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.232</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_3">
+      <static>true</static>
+      <pose>32.052 6.317 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.150</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_4">
+      <static>true</static>
+      <pose>29.722 -9.328 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.259</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_5">
+      <static>true</static>
+      <pose>9.270 7.264 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.231</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_6">
+      <static>true</static>
+      <pose>12.991 -1.546 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.154</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_7">
+      <static>true</static>
+      <pose>7.728 3.412 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.247</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_8">
+      <static>true</static>
+      <pose>22.462 -2.326 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.300</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_9">
+      <static>true</static>
+      <pose>33.425 3.711 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.248</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_10">
+      <static>true</static>
+      <pose>24.653 -2.222 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.170</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_11">
+      <static>true</static>
+      <pose>25.645 0.507 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.197</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_12">
+      <static>true</static>
+      <pose>18.575 7.790 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.290</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_13">
+      <static>true</static>
+      <pose>14.734 1.431 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.198</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_14">
+      <static>true</static>
+      <pose>30.708 -5.457 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.243</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_15">
+      <static>true</static>
+      <pose>6.520 6.653 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.268</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_16">
+      <static>true</static>
+      <pose>11.181 7.530 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.159</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_17">
+      <static>true</static>
+      <pose>14.084 -6.994 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.218</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_18">
+      <static>true</static>
+      <pose>27.890 -5.387 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.158</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_19">
+      <static>true</static>
+      <pose>16.137 -6.030 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.164</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_20">
+      <static>true</static>
+      <pose>21.410 -4.026 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.251</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_21">
+      <static>true</static>
+      <pose>9.985 8.842 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.205</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_22">
+      <static>true</static>
+      <pose>17.211 9.092 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.225</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_23">
+      <static>true</static>
+      <pose>16.757 2.404 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.299</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_24">
+      <static>true</static>
+      <pose>32.468 -0.799 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.264</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_25">
+      <static>true</static>
+      <pose>18.923 0.586 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.268</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_26">
+      <static>true</static>
+      <pose>16.440 4.690 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.257</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_27">
+      <static>true</static>
+      <pose>31.962 -7.701 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.259</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_28">
+      <static>true</static>
+      <pose>31.823 9.359 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.152</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_29">
+      <static>true</static>
+      <pose>29.909 9.624 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.294</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_30">
+      <static>true</static>
+      <pose>8.463 9.453 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.283</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_31">
+      <static>true</static>
+      <pose>28.671 -0.400 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.185</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_32">
+      <static>true</static>
+      <pose>28.056 8.471 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.190</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_33">
+      <static>true</static>
+      <pose>20.168 -1.145 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.290</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_34">
+      <static>true</static>
+      <pose>5.215 4.640 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.242</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_35">
+      <static>true</static>
+      <pose>14.329 -1.394 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.295</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_36">
+      <static>true</static>
+      <pose>12.650 1.722 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.233</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_37">
+      <static>true</static>
+      <pose>28.291 1.210 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.193</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_38">
+      <static>true</static>
+      <pose>16.387 6.362 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.244</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_39">
+      <static>true</static>
+      <pose>32.772 -2.612 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.233</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_40">
+      <static>true</static>
+      <pose>21.818 6.966 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.172</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_41">
+      <static>true</static>
+      <pose>16.195 8.199 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.156</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_42">
+      <static>true</static>
+      <pose>28.681 -1.692 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.274</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_43">
+      <static>true</static>
+      <pose>4.299 -2.699 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.162</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_44">
+      <static>true</static>
+      <pose>5.784 -2.385 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.214</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_45">
+      <static>true</static>
+      <pose>18.665 9.529 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.266</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_46">
+      <static>true</static>
+      <pose>13.266 -4.603 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.279</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_47">
+      <static>true</static>
+      <pose>30.439 0.214 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.202</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_48">
+      <static>true</static>
+      <pose>33.848 -3.681 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.177</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_49">
+      <static>true</static>
+      <pose>30.403 6.247 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.250</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_50">
+      <static>true</static>
+      <pose>32.752 8.514 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.262</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_51">
+      <static>true</static>
+      <pose>24.102 4.292 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.175</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_52">
+      <static>true</static>
+      <pose>21.350 -6.117 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.229</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_53">
+      <static>true</static>
+      <pose>19.703 -8.221 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.297</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_54">
+      <static>true</static>
+      <pose>21.142 -9.872 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.266</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_55">
+      <static>true</static>
+      <pose>33.348 1.797 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.198</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_56">
+      <static>true</static>
+      <pose>9.625 3.451 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.179</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_57">
+      <static>true</static>
+      <pose>21.331 2.045 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.294</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_58">
+      <static>true</static>
+      <pose>6.168 -0.001 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.262</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_59">
+      <static>true</static>
+      <pose>9.317 -2.239 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.159</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_60">
+      <static>true</static>
+      <pose>25.776 -8.245 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.209</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_61">
+      <static>true</static>
+      <pose>26.978 8.306 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.169</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_62">
+      <static>true</static>
+      <pose>6.207 -8.593 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.280</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_63">
+      <static>true</static>
+      <pose>23.022 -0.069 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.175</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_64">
+      <static>true</static>
+      <pose>24.212 -3.640 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.257</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_65">
+      <static>true</static>
+      <pose>6.782 1.575 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.180</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_66">
+      <static>true</static>
+      <pose>18.438 6.271 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.240</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_67">
+      <static>true</static>
+      <pose>23.654 8.274 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.160</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_68">
+      <static>true</static>
+      <pose>33.821 5.624 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.223</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_69">
+      <static>true</static>
+      <pose>25.253 5.783 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.270</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_70">
+      <static>true</static>
+      <pose>13.669 5.933 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.184</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_71">
+      <static>true</static>
+      <pose>7.378 -1.861 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.150</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_72">
+      <static>true</static>
+      <pose>26.331 7.038 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.171</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_73">
+      <static>true</static>
+      <pose>21.121 -8.123 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.209</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_74">
+      <static>true</static>
+      <pose>32.013 3.681 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.274</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_75">
+      <static>true</static>
+      <pose>30.904 1.666 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.156</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_76">
+      <static>true</static>
+      <pose>19.965 6.265 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.300</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_77">
+      <static>true</static>
+      <pose>26.591 -1.215 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.238</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_78">
+      <static>true</static>
+      <pose>32.310 -6.014 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.227</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_79">
+      <static>true</static>
+      <pose>4.720 -6.733 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.283</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_80">
+      <static>true</static>
+      <pose>25.503 2.921 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.242</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_81">
+      <static>true</static>
+      <pose>6.211 -5.072 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.236</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_82">
+      <static>true</static>
+      <pose>15.826 9.840 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.289</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_83">
+      <static>true</static>
+      <pose>8.560 1.799 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.254</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_84">
+      <static>true</static>
+      <pose>8.096 -3.748 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.257</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_85">
+      <static>true</static>
+      <pose>31.033 -3.165 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.186</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_86">
+      <static>true</static>
+      <pose>11.685 -8.547 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.153</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_87">
+      <static>true</static>
+      <pose>10.969 4.975 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.247</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_88">
+      <static>true</static>
+      <pose>29.108 5.152 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.254</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="tree_89">
+      <static>true</static>
+      <pose>6.843 -9.902 3.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v">
+          <geometry><cylinder><radius>0.198</radius><length>6.0</length></cylinder></geometry>
+          <material><ambient>0.35 0.25 0.15 1</ambient><diffuse>0.35 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>2</label></plugin>
+    </model>
+    <model name="d0">
+      <static>true</static>
+      <pose>16.003 -0.655 1.500 0 0 -0.02220</pose>
+      <link name="base_link">
+        <visual name="body">
+          <geometry><box><size>0.2 0.2 0.06</size></box></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="d1">
+      <static>true</static>
+      <pose>14.377 0.546 1.500 0 0 -0.29365</pose>
+      <link name="base_link">
+        <visual name="body">
+          <geometry><box><size>0.2 0.2 0.06</size></box></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="d2">
+      <static>true</static>
+      <pose>14.400 -2.252 1.500 0 0 0.05806</pose>
+      <link name="base_link">
+        <visual name="body">
+          <geometry><box><size>0.2 0.2 0.06</size></box></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="d3">
+      <static>true</static>
+      <pose>12.774 2.545 1.500 0 0 -0.12621</pose>
+      <link name="base_link">
+        <visual name="body">
+          <geometry><box><size>0.2 0.2 0.06</size></box></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="d4">
+      <static>true</static>
+      <pose>12.794 -3.663 1.500 0 0 0.01422</pose>
+      <link name="base_link">
+        <visual name="body">
+          <geometry><box><size>0.2 0.2 0.06</size></box></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="trail_0">
+      <static>true</static>
+      <link name="link">
+        <visual name="p0">
+          <pose>0.000 0.000 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p1">
+          <pose>0.214 0.000 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p2">
+          <pose>0.428 0.000 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p3">
+          <pose>0.642 0.001 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p4">
+          <pose>0.856 0.001 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p5">
+          <pose>1.071 0.002 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p6">
+          <pose>1.285 0.002 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p7">
+          <pose>1.499 0.003 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p8">
+          <pose>1.713 0.003 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p9">
+          <pose>1.927 0.004 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p10">
+          <pose>2.142 0.005 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p11">
+          <pose>2.356 0.005 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p12">
+          <pose>2.570 0.005 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p13">
+          <pose>2.784 0.006 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p14">
+          <pose>2.998 0.007 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p15">
+          <pose>3.213 0.008 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p16">
+          <pose>3.427 0.009 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p17">
+          <pose>3.641 0.010 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p18">
+          <pose>3.855 0.012 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p19">
+          <pose>4.069 0.013 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p20">
+          <pose>4.284 0.014 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p21">
+          <pose>4.498 0.014 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p22">
+          <pose>4.712 0.015 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p23">
+          <pose>4.926 0.015 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p24">
+          <pose>5.140 0.017 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p25">
+          <pose>5.355 0.018 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p26">
+          <pose>5.509 -0.100 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p27">
+          <pose>5.526 -0.309 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p28">
+          <pose>5.655 -0.478 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p29">
+          <pose>5.837 -0.589 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p30">
+          <pose>6.039 -0.659 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p31">
+          <pose>6.249 -0.701 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p32">
+          <pose>6.462 -0.725 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p33">
+          <pose>6.676 -0.734 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p34">
+          <pose>6.887 -0.738 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p35">
+          <pose>7.098 -0.738 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p36">
+          <pose>7.312 -0.735 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p37">
+          <pose>7.530 -0.733 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p38">
+          <pose>7.742 -0.733 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p39">
+          <pose>7.958 -0.734 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p40">
+          <pose>8.168 -0.734 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p41">
+          <pose>8.384 -0.734 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p42">
+          <pose>8.601 -0.733 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p43">
+          <pose>8.816 -0.731 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p44">
+          <pose>9.029 -0.729 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p45">
+          <pose>9.244 -0.729 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p46">
+          <pose>9.456 -0.728 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p47">
+          <pose>9.671 -0.729 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p48">
+          <pose>9.882 -0.730 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p49">
+          <pose>10.097 -0.730 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p50">
+          <pose>10.312 -0.731 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p51">
+          <pose>10.529 -0.731 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p52">
+          <pose>10.741 -0.730 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p53">
+          <pose>10.958 -0.730 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p54">
+          <pose>11.170 -0.728 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p55">
+          <pose>11.388 -0.727 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p56">
+          <pose>11.596 -0.725 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p57">
+          <pose>11.811 -0.723 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p58">
+          <pose>12.025 -0.720 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p59">
+          <pose>12.239 -0.715 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p60">
+          <pose>12.458 -0.707 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p61">
+          <pose>12.668 -0.696 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p62">
+          <pose>12.882 -0.686 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p63">
+          <pose>13.097 -0.681 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p64">
+          <pose>13.310 -0.675 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p65">
+          <pose>13.523 -0.666 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p66">
+          <pose>13.740 -0.653 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p67">
+          <pose>13.954 -0.636 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p68">
+          <pose>14.170 -0.625 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p69">
+          <pose>14.383 -0.623 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p70">
+          <pose>14.597 -0.626 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p71">
+          <pose>14.807 -0.629 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p72">
+          <pose>15.021 -0.634 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p73">
+          <pose>15.241 -0.639 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p74">
+          <pose>15.450 -0.643 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p75">
+          <pose>15.664 -0.647 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+        <visual name="p76">
+          <pose>15.883 -0.652 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.85 0.15 0.15 1</ambient><diffuse>0.85 0.15 0.15 1</diffuse><emissive>0.42 0.07 0.07 1</emissive></material>
+        </visual>
+      </link>
+    </model>
+    <model name="trail_1">
+      <static>true</static>
+      <link name="link">
+        <visual name="p0">
+          <pose>-1.500 1.500 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p1">
+          <pose>-1.296 1.498 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p2">
+          <pose>-1.092 1.494 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p3">
+          <pose>-0.884 1.490 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p4">
+          <pose>-0.674 1.484 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p5">
+          <pose>-0.465 1.478 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p6">
+          <pose>-0.255 1.473 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p7">
+          <pose>-0.044 1.469 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p8">
+          <pose>0.168 1.465 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p9">
+          <pose>0.381 1.461 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p10">
+          <pose>0.594 1.458 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p11">
+          <pose>0.804 1.456 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p12">
+          <pose>1.019 1.454 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p13">
+          <pose>1.232 1.453 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p14">
+          <pose>1.444 1.453 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p15">
+          <pose>1.658 1.452 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p16">
+          <pose>1.872 1.452 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p17">
+          <pose>2.085 1.453 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p18">
+          <pose>2.300 1.453 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p19">
+          <pose>2.511 1.454 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p20">
+          <pose>2.727 1.455 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p21">
+          <pose>2.941 1.457 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p22">
+          <pose>3.154 1.458 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p23">
+          <pose>3.368 1.459 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p24">
+          <pose>3.583 1.460 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p25">
+          <pose>3.796 1.460 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p26">
+          <pose>4.014 1.461 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p27">
+          <pose>4.200 1.449 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p28">
+          <pose>4.370 1.419 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p29">
+          <pose>4.538 1.369 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p30">
+          <pose>4.704 1.302 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p31">
+          <pose>4.869 1.224 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p32">
+          <pose>5.064 1.144 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p33">
+          <pose>5.277 1.094 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p34">
+          <pose>5.484 1.068 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p35">
+          <pose>5.694 1.055 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p36">
+          <pose>5.884 1.031 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p37">
+          <pose>6.076 0.991 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p38">
+          <pose>6.269 0.940 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p39">
+          <pose>6.466 0.884 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p40">
+          <pose>6.668 0.837 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p41">
+          <pose>6.869 0.798 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p42">
+          <pose>7.079 0.768 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p43">
+          <pose>7.284 0.744 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p44">
+          <pose>7.496 0.726 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p45">
+          <pose>7.700 0.714 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p46">
+          <pose>7.913 0.705 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p47">
+          <pose>8.123 0.698 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p48">
+          <pose>8.333 0.693 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p49">
+          <pose>8.546 0.694 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p50">
+          <pose>8.759 0.699 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p51">
+          <pose>8.969 0.705 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p52">
+          <pose>9.176 0.710 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p53">
+          <pose>9.387 0.714 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p54">
+          <pose>9.603 0.718 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p55">
+          <pose>9.817 0.719 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p56">
+          <pose>10.033 0.718 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p57">
+          <pose>10.252 0.718 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p58">
+          <pose>10.464 0.718 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p59">
+          <pose>10.682 0.718 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p60">
+          <pose>10.897 0.718 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p61">
+          <pose>11.109 0.721 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p62">
+          <pose>11.320 0.724 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p63">
+          <pose>11.534 0.726 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p64">
+          <pose>11.744 0.726 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p65">
+          <pose>11.956 0.728 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p66">
+          <pose>12.170 0.729 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p67">
+          <pose>12.386 0.733 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p68">
+          <pose>12.598 0.739 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p69">
+          <pose>12.813 0.751 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p70">
+          <pose>13.024 0.765 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p71">
+          <pose>13.240 0.780 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p72">
+          <pose>13.447 0.791 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p73">
+          <pose>13.666 0.799 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p74">
+          <pose>13.878 0.800 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p75">
+          <pose>14.076 0.746 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+        <visual name="p76">
+          <pose>14.246 0.600 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.95 0.6 0.1 1</ambient><diffuse>0.95 0.6 0.1 1</diffuse><emissive>0.47 0.30 0.05 1</emissive></material>
+        </visual>
+      </link>
+    </model>
+    <model name="trail_2">
+      <static>true</static>
+      <link name="link">
+        <visual name="p0">
+          <pose>-1.500 -1.500 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p1">
+          <pose>-1.296 -1.498 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p2">
+          <pose>-1.092 -1.494 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p3">
+          <pose>-0.884 -1.489 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p4">
+          <pose>-0.675 -1.483 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p5">
+          <pose>-0.466 -1.477 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p6">
+          <pose>-0.256 -1.472 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p7">
+          <pose>-0.045 -1.468 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p8">
+          <pose>0.166 -1.464 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p9">
+          <pose>0.378 -1.460 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p10">
+          <pose>0.591 -1.457 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p11">
+          <pose>0.800 -1.454 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p12">
+          <pose>1.014 -1.451 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p13">
+          <pose>1.227 -1.448 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p14">
+          <pose>1.440 -1.446 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p15">
+          <pose>1.660 -1.444 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p16">
+          <pose>1.871 -1.442 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p17">
+          <pose>2.087 -1.440 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p18">
+          <pose>2.299 -1.437 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p19">
+          <pose>2.512 -1.435 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p20">
+          <pose>2.728 -1.433 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p21">
+          <pose>2.936 -1.432 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p22">
+          <pose>3.153 -1.430 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p23">
+          <pose>3.365 -1.429 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p24">
+          <pose>3.576 -1.427 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p25">
+          <pose>3.793 -1.426 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p26">
+          <pose>4.003 -1.425 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p27">
+          <pose>4.192 -1.434 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p28">
+          <pose>4.366 -1.464 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p29">
+          <pose>4.530 -1.517 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p30">
+          <pose>4.688 -1.589 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p31">
+          <pose>4.847 -1.678 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p32">
+          <pose>5.014 -1.772 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p33">
+          <pose>5.187 -1.861 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p34">
+          <pose>5.373 -1.842 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p35">
+          <pose>5.582 -1.795 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p36">
+          <pose>5.787 -1.801 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p37">
+          <pose>5.990 -1.837 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p38">
+          <pose>6.193 -1.888 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p39">
+          <pose>6.397 -1.947 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p40">
+          <pose>6.601 -2.002 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p41">
+          <pose>6.810 -2.055 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p42">
+          <pose>6.948 -2.196 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p43">
+          <pose>7.112 -2.347 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p44">
+          <pose>7.324 -2.433 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p45">
+          <pose>7.556 -2.463 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p46">
+          <pose>7.788 -2.455 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p47">
+          <pose>8.018 -2.427 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p48">
+          <pose>8.243 -2.392 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p49">
+          <pose>8.466 -2.354 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p50">
+          <pose>8.695 -2.318 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p51">
+          <pose>8.870 -2.407 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p52">
+          <pose>8.909 -2.611 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p53">
+          <pose>9.052 -2.773 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p54">
+          <pose>9.273 -2.878 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p55">
+          <pose>9.535 -2.896 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p56">
+          <pose>9.786 -2.850 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p57">
+          <pose>10.025 -2.771 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p58">
+          <pose>10.256 -2.677 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p59">
+          <pose>10.487 -2.582 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p60">
+          <pose>10.717 -2.496 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p61">
+          <pose>10.950 -2.421 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p62">
+          <pose>11.180 -2.358 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p63">
+          <pose>11.409 -2.305 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p64">
+          <pose>11.644 -2.259 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p65">
+          <pose>11.869 -2.222 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p66">
+          <pose>12.090 -2.196 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p67">
+          <pose>12.303 -2.189 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p68">
+          <pose>12.517 -2.193 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p69">
+          <pose>12.747 -2.197 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p70">
+          <pose>12.968 -2.196 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p71">
+          <pose>13.185 -2.195 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p72">
+          <pose>13.404 -2.205 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p73">
+          <pose>13.613 -2.221 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p74">
+          <pose>13.826 -2.241 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p75">
+          <pose>14.046 -2.258 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+        <visual name="p76">
+          <pose>14.269 -2.258 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.15 0.55 0.9 1</ambient><diffuse>0.15 0.55 0.9 1</diffuse><emissive>0.07 0.28 0.45 1</emissive></material>
+        </visual>
+      </link>
+    </model>
+    <model name="trail_3">
+      <static>true</static>
+      <link name="link">
+        <visual name="p0">
+          <pose>-3.000 3.000 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p1">
+          <pose>-2.796 2.998 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p2">
+          <pose>-2.594 2.994 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p3">
+          <pose>-2.392 2.989 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p4">
+          <pose>-2.187 2.984 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p5">
+          <pose>-1.980 2.977 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p6">
+          <pose>-1.774 2.969 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p7">
+          <pose>-1.567 2.962 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p8">
+          <pose>-1.359 2.955 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p9">
+          <pose>-1.150 2.948 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p10">
+          <pose>-0.941 2.941 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p11">
+          <pose>-0.735 2.935 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p12">
+          <pose>-0.526 2.930 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p13">
+          <pose>-0.316 2.925 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p14">
+          <pose>-0.105 2.921 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p15">
+          <pose>0.111 2.917 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p16">
+          <pose>0.320 2.914 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p17">
+          <pose>0.535 2.911 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p18">
+          <pose>0.746 2.908 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p19">
+          <pose>0.964 2.905 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p20">
+          <pose>1.175 2.903 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p21">
+          <pose>1.388 2.902 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p22">
+          <pose>1.600 2.900 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p23">
+          <pose>1.815 2.899 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p24">
+          <pose>2.032 2.899 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p25">
+          <pose>2.245 2.899 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p26">
+          <pose>2.459 2.900 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p27">
+          <pose>2.668 2.899 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p28">
+          <pose>2.871 2.899 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p29">
+          <pose>3.073 2.897 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p30">
+          <pose>3.270 2.890 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p31">
+          <pose>3.464 2.874 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p32">
+          <pose>3.652 2.851 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p33">
+          <pose>3.843 2.817 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p34">
+          <pose>4.033 2.778 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p35">
+          <pose>4.232 2.734 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p36">
+          <pose>4.425 2.690 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p37">
+          <pose>4.623 2.647 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p38">
+          <pose>4.815 2.607 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p39">
+          <pose>5.010 2.566 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p40">
+          <pose>5.210 2.522 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p41">
+          <pose>5.403 2.478 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p42">
+          <pose>5.599 2.438 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p43">
+          <pose>5.804 2.401 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p44">
+          <pose>6.017 2.379 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p45">
+          <pose>6.234 2.370 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p46">
+          <pose>6.433 2.363 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p47">
+          <pose>6.637 2.341 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p48">
+          <pose>6.838 2.312 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p49">
+          <pose>7.046 2.278 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p50">
+          <pose>7.247 2.246 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p51">
+          <pose>7.450 2.219 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p52">
+          <pose>7.660 2.199 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p53">
+          <pose>7.867 2.204 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p54">
+          <pose>8.024 2.348 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p55">
+          <pose>8.218 2.439 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p56">
+          <pose>8.431 2.482 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p57">
+          <pose>8.650 2.478 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p58">
+          <pose>8.869 2.446 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p59">
+          <pose>9.085 2.398 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p60">
+          <pose>9.300 2.347 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p61">
+          <pose>9.517 2.303 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p62">
+          <pose>9.737 2.266 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p63">
+          <pose>9.955 2.237 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p64">
+          <pose>10.170 2.213 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p65">
+          <pose>10.385 2.194 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p66">
+          <pose>10.604 2.182 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p67">
+          <pose>10.818 2.177 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p68">
+          <pose>11.037 2.176 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p69">
+          <pose>11.245 2.177 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p70">
+          <pose>11.460 2.183 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p71">
+          <pose>11.672 2.195 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p72">
+          <pose>11.886 2.212 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p73">
+          <pose>12.093 2.256 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p74">
+          <pose>12.229 2.416 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p75">
+          <pose>12.428 2.519 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+        <visual name="p76">
+          <pose>12.646 2.553 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient><diffuse>0.6 0.2 0.8 1</diffuse><emissive>0.30 0.10 0.40 1</emissive></material>
+        </visual>
+      </link>
+    </model>
+    <model name="trail_4">
+      <static>true</static>
+      <link name="link">
+        <visual name="p0">
+          <pose>-3.000 -3.000 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p1">
+          <pose>-2.796 -2.998 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p2">
+          <pose>-2.594 -2.994 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p3">
+          <pose>-2.392 -2.989 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p4">
+          <pose>-2.187 -2.984 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p5">
+          <pose>-1.980 -2.977 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p6">
+          <pose>-1.774 -2.969 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p7">
+          <pose>-1.567 -2.962 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p8">
+          <pose>-1.360 -2.955 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p9">
+          <pose>-1.152 -2.948 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p10">
+          <pose>-0.943 -2.941 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p11">
+          <pose>-0.736 -2.935 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p12">
+          <pose>-0.527 -2.929 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p13">
+          <pose>-0.314 -2.923 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p14">
+          <pose>-0.104 -2.918 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p15">
+          <pose>0.106 -2.913 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p16">
+          <pose>0.319 -2.909 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p17">
+          <pose>0.533 -2.904 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p18">
+          <pose>0.745 -2.901 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p19">
+          <pose>0.958 -2.898 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p20">
+          <pose>1.174 -2.895 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p21">
+          <pose>1.388 -2.892 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p22">
+          <pose>1.600 -2.889 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p23">
+          <pose>1.811 -2.887 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p24">
+          <pose>2.025 -2.884 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p25">
+          <pose>2.239 -2.882 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p26">
+          <pose>2.452 -2.880 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p27">
+          <pose>2.664 -2.878 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p28">
+          <pose>2.868 -2.879 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p29">
+          <pose>3.069 -2.884 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p30">
+          <pose>3.262 -2.897 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p31">
+          <pose>3.449 -2.922 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p32">
+          <pose>3.617 -2.991 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p33">
+          <pose>3.747 -3.163 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p34">
+          <pose>3.921 -3.273 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p35">
+          <pose>4.105 -3.338 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p36">
+          <pose>4.300 -3.373 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p37">
+          <pose>4.508 -3.386 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p38">
+          <pose>4.716 -3.394 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p39">
+          <pose>4.931 -3.401 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p40">
+          <pose>5.136 -3.407 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p41">
+          <pose>5.333 -3.420 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p42">
+          <pose>5.529 -3.443 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p43">
+          <pose>5.717 -3.474 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p44">
+          <pose>5.898 -3.517 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p45">
+          <pose>6.084 -3.575 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p46">
+          <pose>6.275 -3.638 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p47">
+          <pose>6.473 -3.699 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p48">
+          <pose>6.674 -3.757 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p49">
+          <pose>6.879 -3.803 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p50">
+          <pose>7.098 -3.835 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p51">
+          <pose>7.313 -3.858 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p52">
+          <pose>7.455 -4.016 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p53">
+          <pose>7.632 -4.136 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p54">
+          <pose>7.827 -4.218 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p55">
+          <pose>8.023 -4.271 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p56">
+          <pose>8.227 -4.309 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p57">
+          <pose>8.440 -4.333 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p58">
+          <pose>8.661 -4.337 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p59">
+          <pose>8.880 -4.323 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p60">
+          <pose>9.103 -4.291 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p61">
+          <pose>9.319 -4.247 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p62">
+          <pose>9.540 -4.195 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p63">
+          <pose>9.762 -4.136 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p64">
+          <pose>9.983 -4.072 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p65">
+          <pose>10.209 -4.004 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p66">
+          <pose>10.427 -3.939 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p67">
+          <pose>10.650 -3.876 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p68">
+          <pose>10.874 -3.820 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p69">
+          <pose>11.098 -3.771 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p70">
+          <pose>11.326 -3.734 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p71">
+          <pose>11.555 -3.708 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p72">
+          <pose>11.777 -3.688 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p73">
+          <pose>12.000 -3.675 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p74">
+          <pose>12.223 -3.670 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p75">
+          <pose>12.445 -3.666 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+        <visual name="p76">
+          <pose>12.660 -3.664 0.01 0 0 0</pose>
+          <geometry><cylinder><radius>0.09</radius><length>0.01</length></cylinder></geometry>
+          <material><ambient>0.1 0.7 0.3 1</ambient><diffuse>0.1 0.7 0.3 1</diffuse><emissive>0.05 0.35 0.15 1</emissive></material>
+        </visual>
+      </link>
+    </model>
+    <model name="snap_chase">
+      <static>true</static>
+      <pose>7.071 -0.540 4.000 0.0000 0.2709 -0.0222</pose>
+      <link name="link">
+        <sensor name="cam" type="camera">
+          <update_rate>2</update_rate>
+          <always_on>1</always_on>
+          <camera>
+            <horizontal_fov>1.3090</horizontal_fov>
+            <image><width>1600</width><height>900</height><format>R8G8B8</format></image>
+            <clip><near>0.1</near><far>200</far></clip>
+            <save enabled="true"><path>/tmp/gz_snapshot/chase</path></save>
+          </camera>
+        </sensor>
+      </link>
+    </model>
+    <model name="snap_top">
+      <static>true</static>
+      <pose>12.070 -0.696 38.000 0.0000 1.5708 0.0000</pose>
+      <link name="link">
+        <sensor name="cam" type="camera">
+          <update_rate>2</update_rate>
+          <always_on>1</always_on>
+          <camera>
+            <horizontal_fov>1.2217</horizontal_fov>
+            <image><width>1600</width><height>900</height><format>R8G8B8</format></image>
+            <clip><near>0.1</near><far>200</far></clip>
+            <save enabled="true"><path>/tmp/gz_snapshot/top</path></save>
+          </camera>
+        </sensor>
+      </link>
+    </model>
+  </world>
+</sdf>
